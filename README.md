@@ -57,11 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Greystar](http://greystar.com)** | **[Legal & Compliance Intern - Marketing Operations](https://jobright.ai/jobs/info/6aee3030d20350c7a507a238?utm_campaign=1055&utm_source=git)** | South Carolina, United States | Remote | Nov 29 |
+| ↳ | **[Legal & Compliance Intern - Marketing Operations](https://jobright.ai/jobs/info/6aee3cbcbd2f33eea72d9eea?utm_campaign=1055&utm_source=git)** | South Carolina, United States | Remote | Nov 29 |
+| **[Howmet Aerospace](https://www.howmet.com)** | **[Intern - Ethics and Compliance (Legal)](https://jobright.ai/jobs/info/6ab57d599d4843569fe49f94?utm_campaign=1055&utm_source=git)** | Pittsburgh, PA, United States | Hybrid | Nov 29 |
 | **[Segal](https://www.segalco.com)** | **[2027 Summer Intern - Compliance](https://jobright.ai/jobs/info/6ab62045b3db59402d0ffee9?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | Hybrid | Nov 29 |
 | **[Johnson Controls](http://www.johnsoncontrols.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6aee64b0e0c9de7b05f8e97b?utm_campaign=1055&utm_source=git)** | Milwaukee, WI, United States | On Site | Nov 29 |
 | **[BDO USA](https://www.bdo.com/)** | **[Assurance Intern, Risk Advisory Services - Summer 2027 (Dallas)](https://jobright.ai/jobs/info/6ad291cd83ada13a9da0698c?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Nov 29 |
 | **[Tuff City Records](http://www.tuffcity.com)** | **[Legal Intern (100% on site)](https://jobright.ai/jobs/info/6a51c19602522b5b722eaf29?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Nov 29 |
-| **[Shure](http://www.shure.com)** | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6a989df9c8ed473c5c76521b?utm_campaign=1055&utm_source=git)** | Niles, IL, United States | Remote | Nov 28 |
+| **[Shure](http://www.shure.com)** | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6a9a0e0a040e5c3d0759a8bf?utm_campaign=1055&utm_source=git)** | Niles, IL, United States | Remote | Nov 28 |
 | **[DarrowEverett LLP](https://www.darroweverett.com)** | **[2027 Summer Associate - Intern](https://jobright.ai/jobs/info/6b0b1037b80cc2b409d88791?utm_campaign=1055&utm_source=git)** | Tampa, FL, United States | On Site | Nov 28 |
 | **[Ascension](https://healthcare.ascension.org)** | **[Strategic Sourcing Contracting Operations Intern](https://jobright.ai/jobs/info/6acd5511d113c967e3c7d5cb?utm_campaign=1055&utm_source=git)** | Saint Louis, MO, United States | Remote | Nov 28 |
 | ↳ | **[Strategic Sourcing Contracting Operations Intern](https://jobright.ai/jobs/info/6accf08f002e496d4beefa78?utm_campaign=1055&utm_source=git)** | St. Louis, MO, United States | Remote | Nov 28 |
@@ -73,8 +76,8 @@ For a complete list, click the following sortable link below:
 | **[Cintas](https://www.cintas.com)** | **[IT Intern - Security, Governance, Risk, & Compliance](https://jobright.ai/jobs/info/6af8628a35427cce9bb2d7d0?utm_campaign=1055&utm_source=git)** | Mason, OH, United States | On Site | Nov 28 |
 | **[First Onsite Property Restoration](https://firstonsite.com)** | **[Intern - Legal](https://jobright.ai/jobs/info/6aece740a9ea762a040932d3?utm_campaign=1055&utm_source=git)** | Greenwood Village, CO, United States | On Site | Nov 28 |
 | **[Teck Resources Limited](http://www.teck.com/)** | **[Contracts Intern](https://jobright.ai/jobs/info/6ad6cada67bec1d0d9c71df8?utm_campaign=1055&utm_source=git)** | Red Dog Mine, AK, United States | On Site | Nov 28 |
-| **[SPX Technologies](http://www.spx.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6aee3b925c81f621d31143f4?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Nov 28 |
-| ↳ | **[Legal Intern Job Details / our team](https://jobright.ai/jobs/info/6aeeac740fe787d00ed181c6?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Nov 28 |
+| **[SPX Technologies](http://www.spx.com)** | **[Legal Intern Job Details / our team](https://jobright.ai/jobs/info/6aeeac740fe787d00ed181c6?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Nov 28 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6aee3b925c81f621d31143f4?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Nov 28 |
 | **[Environmental Defense Fund](https://www.edf.org/)** | **[1L Legal Intern](https://jobright.ai/jobs/info/6aed8359c7498922fe0c3390?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | Remote | Nov 28 |
 | **[Brennan Center for Justice](http://www.brennancenter.org/)** | **[Summer 2027 Democracy Legal Internship - NYC and DC](https://jobright.ai/jobs/info/6ac085244ac55253f5d692d6?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
 | ↳ | **[Summer 2027 Liberty and National Security Legal Internship - NYC and DC](https://jobright.ai/jobs/info/6ac08536d9621c5b28397ea8?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
@@ -89,7 +92,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Law Reform Legal Intern, 2L- Summer 2027](https://jobright.ai/jobs/info/6af77148e3d8d612bf423662?utm_campaign=1055&utm_source=git)** | New York, New York, United States | On Site | Nov 27 |
 | ↳ | **[Civil Practice Legal Intern – Spring 2027](https://jobright.ai/jobs/info/6abfbeb1d9621c5b28394371?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
 | **[Fish & Richardson P.C.](http://www.fr.com/)** | **[2027 1L Patent Litigation Summer Associate (JD Class 2029)](https://jobright.ai/jobs/info/6ad0ae25614121de7d947b31?utm_campaign=1055&utm_source=git)** | Minneapolis, MN, United States | On Site | Nov 27 |
-| **[Kroll](http://www.kroll.com)** | **[Intern, Trade and Customs](https://jobright.ai/jobs/info/6a9b28dbfe45b8490f607164?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
+| **[Kroll](http://www.kroll.com)** | **[Intern, Trade and Customs](https://jobright.ai/jobs/info/6a9b2a7ad5ff1f3f1c39de8d?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
 | **[Western Alliance Bank](https://www.westernalliancebancorporation.com)** | **[Summer 2027 Internship - Phoenix, AZ - Compliance](https://jobright.ai/jobs/info/6aecff12ab48a707938205cb?utm_campaign=1055&utm_source=git)** | Phoenix, AZ, United States | On Site | Nov 27 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Contracts Intern, Summer 2027 (Cedar Rapids, IA)](https://jobright.ai/jobs/info/6b08f53a700f378d64866e7c?utm_campaign=1055&utm_source=git)** | Cedar Rapids, IA, United States | On Site | Nov 27 |
 | **[BetaNXT](https://betanxt.com)** | **[Intern, Procurement](https://jobright.ai/jobs/info/6b09a5b0dd884ad2cc58dbba?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Nov 27 |
@@ -132,8 +135,8 @@ For a complete list, click the following sortable link below:
 | **[Church Pension Group](https://www.cpg.org/)** | **[Legal Associate- 2027 Summer Hire](https://jobright.ai/jobs/info/6acfe129c9f40bec907fe916?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Nov 26 |
 | **[Lockton](https://global.lockton.com)** | **[Risk Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e0addef18223c854cd3b?utm_campaign=1055&utm_source=git)** | Saint Louis, MO, United States | On Site | Nov 26 |
 | ↳ | **[Risk Solutions Intern - June 2027](https://jobright.ai/jobs/info/6a97e1c8d356304a02688550?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Nov 26 |
-| **[Allyn International](http://allynintl.com)** | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6b074c33fbcb892eea5e22c8?utm_campaign=1055&utm_source=git)** | Fort Myers, FL, United States | On Site | Nov 25 |
-| ↳ | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6b074bc6fbcb892eea5e2296?utm_campaign=1055&utm_source=git)** | Glenville, NY, United States | On Site | Nov 25 |
+| **[Allyn International](http://allynintl.com)** | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6b074bc6fbcb892eea5e2296?utm_campaign=1055&utm_source=git)** | Glenville, NY, United States | On Site | Nov 25 |
+| ↳ | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6b074c33fbcb892eea5e22c8?utm_campaign=1055&utm_source=git)** | Fort Myers, FL, United States | On Site | Nov 25 |
 | **[OpenSesame](http://www.OpenSesame.com)** | **[Security and Compliance Internship - Summer 2027](https://jobright.ai/jobs/info/6b076c4f6c5083822fdc998b?utm_campaign=1055&utm_source=git)** | United States | Remote | Nov 25 |
 | ↳ | **[Legal Internship - Summer 2027](https://jobright.ai/jobs/info/6b0775a908b131a5c657aabb?utm_campaign=1055&utm_source=git)** | United States | Remote | Nov 25 |
 | **[ABRAMS](http://www.abramsbooks.com)** | **[Subsidiary Rights & Sales Intern](https://jobright.ai/jobs/info/6b076cdcfbcb892eea5e3239?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Nov 25 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Arkansas Children's](https://www.archildrens.org/locations/arkansas-childrens-nw)** | **[Healthcare Legal Intern- Summer 2027](https://jobright.ai/jobs/info/6ae8aba06c51033758f41776?utm_campaign=1055&utm_source=git)** | Little Rock, AR, United States | On Site | Nov 25 |
 | **[The Legal Aid Society](https://legalaidnyc.org/)** | **[Civil Practice Elder Justice Unit Legal Intern, 2L - Summer 2027](https://jobright.ai/jobs/info/6b0719492c2b1d2eebe12093?utm_campaign=1055&utm_source=git)** | Bronx, NY, United States | On Site | Nov 25 |
 | **[ORION](https://www.oriongroupholdingsinc.com/)** | **[Corporate Legal Intern](https://jobright.ai/jobs/info/6af4b12e3a9a26aee709fbe1?utm_campaign=1055&utm_source=git)** | Houston, TX, United States | On Site | Nov 25 |
-| **[Newrez](https://www.newrez.com)** | **[2027 Summer Internship – Homeowner Advocate - Regulatory Resolution](https://jobright.ai/jobs/info/6a9711b5e4e60e4b8da5bde8?utm_campaign=1055&utm_source=git)** | Coppell, TX, United States | On Site | Nov 25 |
-| **[RWE](https://www.rwe.com)** | **[Legal Intern, Summer 2027 Job Details / RWE](https://jobright.ai/jobs/info/6b07105e2c2b1d2eebe11a6c?utm_campaign=1055&utm_source=git)** | Austin, TX, United States | On Site | Nov 25 |
-| ↳ | **[Legal Intern, Summer 2027 Job Details / RWE](https://jobright.ai/jobs/info/6b07114c6c5083822fdc673e?utm_campaign=1055&utm_source=git)** | Austin, TX, United States | On Site | Nov 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

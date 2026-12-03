@@ -57,11 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Lincoln Center for the Performing Arts](http://www.lincolncenter.org/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b11dc63d9699dd7c0d8f94c?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
+| **[DEKA Research & Development](http://www.dekaresearch.com)** | **[IP Law Internship- Summer 2027](https://jobright.ai/jobs/info/6b11d8ca16fb26a9adf2cdb2?utm_campaign=1055&utm_source=git)** | Manchester, NH, United States | On Site | Dec 03 |
+| **[Brennan Center for Justice](http://www.brennancenter.org/)** | **[Summer 2027 Office of the General Counsel Legal Internship](https://jobright.ai/jobs/info/6b11d62759467c9f3c096ce7?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | On Site | Dec 03 |
 | **[GZTV Inc.](www.gztvnetwork.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b11c81b1ea92104b5f85898?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 03 |
 | **[NAVY EXCHANGE SERVICE COMMAND (NEXCOM)](https://www.mynavyexchange.com)** | **[INTERN (CORPORATE CONTRACTS)](https://jobright.ai/jobs/info/6b11c512a7230599b17dc1c5?utm_campaign=1055&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
 | **[Cargo Aircraft Management, Inc.](https://www.cargoleasing.com)** | **[CAM INTERN CONTRACTS](https://jobright.ai/jobs/info/6b11c4791ea92104b5f856be?utm_campaign=1055&utm_source=git)** | Wilmington, OH, United States | On Site | Dec 03 |
-| **[Clarkson Law Firm](https://clarksonlawfirm.com)** | **[Remote '27 Spring Legal Intern](https://jobright.ai/jobs/info/6b11c09d3e3468f6f3dbac3a?utm_campaign=1055&utm_source=git)** | Malibu, CA, United States | Remote | Dec 03 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Legal)](https://jobright.ai/jobs/info/6aa16323dbc0e60e37e110f3?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 03 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Legal)](https://jobright.ai/jobs/info/6aa1684a2f936e4a53dab84b?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 03 |
 | **[Pilot Company](http://www.pilotflyingj.com)** | **[Program Intern, Enterprise Risk Management](https://jobright.ai/jobs/info/6aa076b9a2266b538d2308d6?utm_campaign=1055&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 03 |
 | **[NAVY EXCHANGE SERVICE COMMAND (NEXCOM)](https://www.mynavyexchange.com)** | **[INTERN (CONTRACTS/POLICY)](https://jobright.ai/jobs/info/6b11a95fffcc4a68edc511cb?utm_campaign=1055&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 03 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Contracts Intern, Summer 2027 - Wayne, NJ](https://jobright.ai/jobs/info/6ad932cbb0725dc268ddadec?utm_campaign=1055&utm_source=git)** | Wayne, NJ, United States | On Site | Dec 03 |
@@ -111,7 +113,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Governance & Reporting Intern [2027 Internship Program]](https://jobright.ai/jobs/info/6ab2854a326574570a00142c?utm_campaign=1055&utm_source=git)** | Tampa, FL, United States | Hybrid | Dec 02 |
 | ↳ | **[Compliance Intern [2027 Internship Program]](https://jobright.ai/jobs/info/6a90535d8ffa38557e6cc321?utm_campaign=1055&utm_source=git)** | Jersey City, NJ, United States | Hybrid | Dec 02 |
 | **[Unified Patents](http://unifiedpatents.com/)** | **[Intern](https://jobright.ai/jobs/info/6a41c6f29dd7f954cafe946a?utm_campaign=1055&utm_source=git)** | San Jose, CA, United States | Remote | Dec 02 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Legal Intern](https://jobright.ai/jobs/info/6b10586f2359c0f0a54ea95a?utm_campaign=1055&utm_source=git)** | Arlington, TX, United States | On Site | Dec 02 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Legal Intern](https://jobright.ai/jobs/info/6b1067110e58d1ef57a42752?utm_campaign=1055&utm_source=git)** | Arlington, TX, United States | On Site | Dec 02 |
 | **[BFL CANADA](https://www.bflcanada.ca)** | **[Student-at-Law](https://jobright.ai/jobs/info/6b075c5a20135524ca72bfa2?utm_campaign=1055&utm_source=git)** | Montreal, QC, Canada | Hybrid | Dec 02 |
 | **[National Life Group](https://www.nationallife.com)** | **[Law & Compliance Intern – Summer 2027](https://jobright.ai/jobs/info/6b105f312359c0f0a54eb179?utm_campaign=1055&utm_source=git)** | Addison, TX, United States | On Site | Dec 02 |
 | **[Eide Bailly](http://www.eidebailly.com)** | **[Healthcare Regulatory Intern](https://jobright.ai/jobs/info/6ad7be0067bec1d0d9c78842?utm_campaign=1055&utm_source=git)** | Omaha, Nebraska, United States | On Site | Dec 02 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[The Legal Aid Society](https://legalaidnyc.org/)** | **[Criminal Defense Practice Legal Intern, 1L – Summer 2027](https://jobright.ai/jobs/info/6b0f03c5b92357529f91fdb4?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
 | **[GM Financial](https://www.gmfinancial.com/)** | **[Intern - Compliance](https://jobright.ai/jobs/info/6af2059b905985ccaa407b1d?utm_campaign=1055&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Dec 01 |
 | **[State Street](https://www.statestreet.com/)** | **[State Street Enterprise Risk Management - Market Risk Internship - Summer 2027](https://jobright.ai/jobs/info/6b0ef928bfbd3c7230fb4f87?utm_campaign=1055&utm_source=git)** | Boston, MA, United States | On Site | Dec 01 |
-| **[The Legal Aid Society](https://legalaidnyc.org/)** | **[Civil Practice Legal Intern, 1L – Summer 2027](https://jobright.ai/jobs/info/6b0f037dbfbd3c7230fb54a3?utm_campaign=1055&utm_source=git)** | New York, New York, United States | On Site | Dec 01 |
-| **[New York Legal Assistance Group](https://www.nylag.org)** | **[Summer 2027 Legal Intern, LegalHealth Unit](https://jobright.ai/jobs/info/6b0f0cb7b92357529f920459?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

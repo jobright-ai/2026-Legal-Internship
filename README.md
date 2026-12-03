@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[State of Missouri](http://mo.gov)** | **[GCO Summer Internship - 5050500](https://jobright.ai/jobs/info/6b110cde21c4a2a667e955f4?utm_campaign=1055&utm_source=git)** | Jefferson City, MO, United States | On Site | Dec 02 |
+| **[Daimler Truck North America](https://northamerica.daimlertruck.com)** | **[Legal Summer Intern](https://jobright.ai/jobs/info/6b10fa8554b2ba99e32cde0e?utm_campaign=1055&utm_source=git)** | Portland, OR, United States | Hybrid | Dec 02 |
 | **[Northwest Health Law Advocates](https://nohla.org)** | **[Legal Intern](https://jobright.ai/jobs/info/6b10f5ff277b2b5c22f4a62a?utm_campaign=1055&utm_source=git)** | Seattle, WA, United States | Remote | Dec 02 |
 | **[The ACLU of Washington](https://www.aclu-wa.org)** | **[Winter-Spring 2027 Legal Internship-Externship](https://jobright.ai/jobs/info/6aebd0f5765815f7d7463e2c?utm_campaign=1055&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 02 |
 | **[Create Music Group](https://www.createmusicgroup.com/)** | **[Business and Legal Affairs Intern](https://jobright.ai/jobs/info/6b10c9ec277b2b5c22f49bb8?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 02 |
@@ -74,7 +76,7 @@ For a complete list, click the following sortable link below:
 | **[The Depository Trust & Clearing Corporation (DTCC)](http://www.dtcc.com/)** | **[Operational Risk Intern [2027 Internship Program]](https://jobright.ai/jobs/info/6a8dfaa8581f2d7bfdfea48a?utm_campaign=1055&utm_source=git)** | Jersey City, NJ, United States | Hybrid | Dec 02 |
 | ↳ | **[Compliance Intern [2027 Internship Program]](https://jobright.ai/jobs/info/6a90535d8ffa38557e6cc321?utm_campaign=1055&utm_source=git)** | Jersey City, NJ, United States | Hybrid | Dec 02 |
 | **[Unified Patents](http://unifiedpatents.com/)** | **[Intern](https://jobright.ai/jobs/info/6a41c6f29dd7f954cafe946a?utm_campaign=1055&utm_source=git)** | San Jose, CA, United States | Remote | Dec 02 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Legal Intern](https://jobright.ai/jobs/info/6b1067110e58d1ef57a42752?utm_campaign=1055&utm_source=git)** | Arlington, TX, United States | On Site | Dec 02 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Legal Intern](https://jobright.ai/jobs/info/6b1057cb2359c0f0a54ea855?utm_campaign=1055&utm_source=git)** | Arlington, TX, United States | On Site | Dec 02 |
 | **[BFL CANADA](https://www.bflcanada.ca)** | **[Student-at-Law](https://jobright.ai/jobs/info/6b075c5a20135524ca72bfa2?utm_campaign=1055&utm_source=git)** | Montreal, QC, Canada | Hybrid | Dec 02 |
 | **[National Life Group](https://www.nationallife.com)** | **[Law & Compliance Intern – Summer 2027](https://jobright.ai/jobs/info/6b105f312359c0f0a54eb179?utm_campaign=1055&utm_source=git)** | Addison, TX, United States | On Site | Dec 02 |
 | **[Eide Bailly](http://www.eidebailly.com)** | **[Healthcare Regulatory Intern](https://jobright.ai/jobs/info/6ad7be0067bec1d0d9c78842?utm_campaign=1055&utm_source=git)** | Omaha, Nebraska, United States | On Site | Dec 02 |
@@ -103,7 +105,6 @@ For a complete list, click the following sortable link below:
 | **[Advantest](http://www.advantest.com/)** | **[Compliance Data & System Support Intern](https://jobright.ai/jobs/info/6b0f9e4f7f9bce3d56c5bada?utm_campaign=1055&utm_source=git)** | San Jose, CA, United States | On Site | Dec 01 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Criminal Intelligence & Financial Exploitation Intern](https://jobright.ai/jobs/info/6b0f62c73537ca63765f7083?utm_campaign=1055&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 01 |
 | **[KeyBank](http://www.key.com/personal/index.jsp?key=com)** | **[2027 Summer Risk Management Internship Program- Cleveland](https://jobright.ai/jobs/info/6b1081519889c8801051ab53?utm_campaign=1055&utm_source=git)** | Cleveland, OH, United States | Hybrid | Dec 01 |
-| **[Daimler Truck North America](https://northamerica.daimlertruck.com)** | **[Legal Summer Intern](https://jobright.ai/jobs/info/6b10fa8554b2ba99e32cde0e?utm_campaign=1055&utm_source=git)** | Portland, OR, United States | Hybrid | Dec 01 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Market Regulation Examination Intern](https://jobright.ai/jobs/info/6b0f2ec6f9455b0083abf7d0?utm_campaign=1055&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 01 |
 | **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[Litigation Intern - Undergraduate Internship – Summer 2027](https://jobright.ai/jobs/info/6b0f392cf9455b0083ac0202?utm_campaign=1055&utm_source=git)** | Mooresville, NC, United States | On Site | Dec 01 |
 | **[Airbnb](https://www.airbnb.com)** | **[Legal Intern, General Counsel](https://jobright.ai/jobs/info/6b0f061db92357529f920152?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 01 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[2027 Summer Veteran Law Clerk - Office of Military and Veteran Legal Assistance (OMVLA)](https://jobright.ai/jobs/info/6b0e93f37e6652edfa94ad1b?utm_campaign=1055&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 01 |
 | **[Liberty Mutual Insurance](http://www.libertymutualgroup.com)** | **[Summer 2027 Law Clerk - Staff Legal](https://jobright.ai/jobs/info/6af1f67b1116f6f0a0763c8b?utm_campaign=1055&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[PX Compliance Intern](https://jobright.ai/jobs/info/6af257b28cbcfef4a59dbb1d?utm_campaign=1055&utm_source=git)** | Westminster, CO, United States | Hybrid | Dec 01 |
-| **[Travelers](https://www.travelers.com/)** | **[Risk Control Intern](https://jobright.ai/jobs/info/6b0ec6b9ee8438c63c015a7a?utm_campaign=1055&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

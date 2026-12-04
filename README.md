@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[American Industrial Transport - AITX](https://aitx.com/)** | **[Legal (Compliance & Risk Management) Intern](https://jobright.ai/jobs/info/6b126a3dcb4e76ecee63fa03?utm_campaign=1055&utm_source=git)** | St. Charles, MO, United States | On Site | Dec 03 |
+| ↳ | **[Legal - Contracts Internship](https://jobright.ai/jobs/info/6b126a32085aa0770a933f02?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 03 |
 | **[Bondurant](https://www.bmelaw.com/)** | **[2027 1L Summer Associate](https://jobright.ai/jobs/info/6b125fd959467c9f3c09aacd?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 03 |
 | **[TikTok](https://www.tiktok.com)** | **[NA Regional & Product Policy - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://jobright.ai/jobs/info/6ae5375177c09cb3bd4b29a9?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | **[The Pennsylvania Innocence Project (PaIP)](https://www.painnocence.org)** | **[Criminal Justice Internship for Undergraduate Students, Summer 2027](https://jobright.ai/jobs/info/6b12156d59467c9f3c0995eb?utm_campaign=1055&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 03 |
@@ -70,8 +72,8 @@ For a complete list, click the following sortable link below:
 | **[EssilorLuxottica](https://www.essilorluxottica.com)** | **[EyeMed Compliance Summer 2027 Intern](https://jobright.ai/jobs/info/6b0ddeea621caf01dbd9f511?utm_campaign=1055&utm_source=git)** | Mason, OH, United States | On Site | Dec 03 |
 | **[New York State Justice Center for the Protection of People with Special Needs](http://www.justicecenter.ny.gov)** | **[Student Assistant (Legal Intern)](https://jobright.ai/jobs/info/6b11f5ca16fb26a9adf2e607?utm_campaign=1055&utm_source=git)** | White Plains, NY, United States | On Site | Dec 03 |
 | ↳ | **[Student Assistant (Legal Intern)](https://jobright.ai/jobs/info/6b11f5c9ceef8eadd2d71f5e?utm_campaign=1055&utm_source=git)** | Delmar, NY, United States | On Site | Dec 03 |
-| **[International Rescue Committee](http://www.rescue.org)** | **[Immigration Intern (Spring 2026)](https://jobright.ai/jobs/info/6a536698d007ee02d95fb405?utm_campaign=1055&utm_source=git)** | Silver Spring, MD USA, United States of America | Hybrid | Dec 03 |
-| ↳ | **[Immigration Intern (Spring 2026)](https://jobright.ai/jobs/info/6908880dd046ab6061ccba0a?utm_campaign=1055&utm_source=git)** | Silver Spring, MD USA | Hybrid | Dec 03 |
+| **[International Rescue Committee](http://www.rescue.org)** | **[Immigration Intern (Spring 2026)](https://jobright.ai/jobs/info/6908880dd046ab6061ccba0a?utm_campaign=1055&utm_source=git)** | Silver Spring, MD USA | Hybrid | Dec 03 |
+| ↳ | **[Immigration Intern (Spring 2026)](https://jobright.ai/jobs/info/6a536698d007ee02d95fb405?utm_campaign=1055&utm_source=git)** | Silver Spring, MD USA, United States of America | Hybrid | Dec 03 |
 | **[Lincoln Center for the Performing Arts](http://www.lincolncenter.org/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b11dc63d9699dd7c0d8f94c?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | **[GZTV Inc.](www.gztvnetwork.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b11c81b1ea92104b5f85898?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 03 |
 | **[Cargo Aircraft Management, Inc.](https://www.cargoleasing.com)** | **[CAM INTERN CONTRACTS](https://jobright.ai/jobs/info/6b11c4791ea92104b5f856be?utm_campaign=1055&utm_source=git)** | Wilmington, OH, United States | On Site | Dec 03 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Criminal Intelligence & Financial Exploitation Intern](https://jobright.ai/jobs/info/6b0f62c73537ca63765f7083?utm_campaign=1055&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 01 |
 | **[KeyBank](http://www.key.com/personal/index.jsp?key=com)** | **[2027 Summer Risk Management Internship Program- Cleveland](https://jobright.ai/jobs/info/6b1081519889c8801051ab53?utm_campaign=1055&utm_source=git)** | Cleveland, OH, United States | Hybrid | Dec 01 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Market Regulation Examination Intern](https://jobright.ai/jobs/info/6b0f2ec6f9455b0083abf7d0?utm_campaign=1055&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 01 |
-| **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[Litigation Intern - Undergraduate Internship – Summer 2027](https://jobright.ai/jobs/info/6b0f392cf9455b0083ac0202?utm_campaign=1055&utm_source=git)** | Mooresville, NC, United States | On Site | Dec 01 |
-| **[Airbnb](https://www.airbnb.com)** | **[Legal Intern, General Counsel](https://jobright.ai/jobs/info/6b0f061db92357529f920152?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

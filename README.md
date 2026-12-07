@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Fanatics](http://www.fanaticsinc.com)** | **[Summer 2027 Internship - Legal Intern](https://jobright.ai/jobs/info/6af9ae58f015f35e7418dc0c?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 07 |
 | **[Strive Solutions](strive-solutions.org)** | **[Financial Compliance and Procure-to-Pay Intern](https://jobright.ai/jobs/info/6b162c2f6bbb371406ba7d3b?utm_campaign=1055&utm_source=git)** | Rochester, NY, United States | On Site | Dec 06 |
 | **[Prairie State Legal Services Inc.](https://pslegal.org)** | **[Summer 2027 Law Student Internship](https://jobright.ai/jobs/info/6b0ef939ee8438c63c0172c1?utm_campaign=1055&utm_source=git)** | Illinois, United States | On Site | Dec 06 |
 | **[Bondurant](https://www.bmelaw.com/)** | **[2027 1L Summer Associate](https://jobright.ai/jobs/info/6b125fd959467c9f3c09aacd?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 06 |
@@ -74,8 +75,8 @@ For a complete list, click the following sortable link below:
 | **[Golden Hippo®](http://goldenhippomedia.com)** | **[Legal Intern, Contracts - Spring 2027](https://jobright.ai/jobs/info/6b146294741fcdbeaa471945?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 05 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)](https://jobright.ai/jobs/info/6adba9fa9e3e874dbfba11c5?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
 | ↳ | **[Summer Associate Internship (Enterprise Risk - Data Risk Governance)](https://jobright.ai/jobs/info/6abea9e88ff3fb9b3bc74f6a?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
+| ↳ | **[Summer Associate Internship (Enterprise Risk - Data Risk Governance)](https://jobright.ai/jobs/info/6aa16315dbc0e60e37e110eb?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
 | ↳ | **[Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)](https://jobright.ai/jobs/info/6aa168542f936e4a53dab853?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
-| ↳ | **[Summer Associate Internship (Enterprise Risk - Data Risk Governance)](https://jobright.ai/jobs/info/6aa168332f936e4a53dab834?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - Regulatory Products Intern](https://jobright.ai/jobs/info/6adbc32ec5c64fa3d9cb10a9?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 05 |
 | ↳ | **[Summer Internship Program 2027 - Market Regulation Intern](https://jobright.ai/jobs/info/6adbc32a46a8cabdc1ff4984?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 05 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Fraud Data Governance)](https://jobright.ai/jobs/info/6aa163203272060a8e3ef869?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
@@ -122,9 +123,9 @@ For a complete list, click the following sortable link below:
 | **[North Carolina's Electric Cooperatives](https://www.ncelectriccooperatives.com/)** | **[Compliance Intern](https://jobright.ai/jobs/info/6b131dec64a918e3999f870e?utm_campaign=1055&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 04 |
 | **[Oak Ridge National Laboratory](http://www.ornl.gov/)** | **[Summer Legal Intern](https://jobright.ai/jobs/info/6b131b571d0a5ca530b409a8?utm_campaign=1055&utm_source=git)** | Oak Ridge, TN, United States | On Site | Dec 04 |
 | **[Shrub Oak International School](https://www.shruboak.org)** | **[INTERN-Registrar & Compliance](https://jobright.ai/jobs/info/6b1319a127e95e21ac716d90?utm_campaign=1055&utm_source=git)** | Mohegan Lake, NY, United States | On Site | Dec 04 |
-| **[Vanderbilt Mortgage and Finance, Inc](https://www.vmf.com)** | **[Legal Internship](https://jobright.ai/jobs/info/6b131e9527e95e21ac71726e?utm_campaign=1055&utm_source=git)** | Maryville, TN, United States | On Site | Dec 04 |
-| ↳ | **[Risk Management Internship](https://jobright.ai/jobs/info/6b131ea11d0a5ca530b40d85?utm_campaign=1055&utm_source=git)** | Maryville, TN, United States | On Site | Dec 04 |
+| **[Vanderbilt Mortgage and Finance, Inc](https://www.vmf.com)** | **[Risk Management Internship](https://jobright.ai/jobs/info/6b131ea11d0a5ca530b40d85?utm_campaign=1055&utm_source=git)** | Maryville, TN, United States | On Site | Dec 04 |
 | ↳ | **[Compliance Audit Internship](https://jobright.ai/jobs/info/6b131ea7593d8542eff5468d?utm_campaign=1055&utm_source=git)** | Maryville, TN, United States | On Site | Dec 04 |
+| ↳ | **[Legal Internship](https://jobright.ai/jobs/info/6b131e9527e95e21ac71726e?utm_campaign=1055&utm_source=git)** | Maryville, TN, United States | On Site | Dec 04 |
 | **[First Financial Bank](http://www.bankatfirst.com)** | **[Intern, Enterprise Risk Management](https://jobright.ai/jobs/info/6b1313e027e95e21ac716ac3?utm_campaign=1055&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 04 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Risk Analyst)](https://jobright.ai/jobs/info/6aa163142f936e4a53dab76f?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | On Site | Dec 04 |
 | **[First Liberty Institute](https://firstliberty.org)** | **[2027 Summer Intern - Legal](https://jobright.ai/jobs/info/6b130a7f1d0a5ca530b40134?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | On Site | Dec 04 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Corporate Risk and Broking - Internship - Client Advocacy, Commercial Lines - New York, Chicago and Atlanta -2027](https://jobright.ai/jobs/info/6af1f8e08cbcfef4a59d6e1b?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 04 |
 | **[Milwaukee County](http://city.milwaukee.gov/DCD)** | **[Administrative Intern Investigations](https://jobright.ai/jobs/info/6b12f7b527e95e21ac715777?utm_campaign=1055&utm_source=git)** | Milwaukee County, Wisconsin, United States | On Site | Dec 03 |
 | **[TikTok](https://www.tiktok.com)** | **[NA Regional & Product Policy - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://jobright.ai/jobs/info/6ae5375177c09cb3bd4b29a9?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
-| **[Connecticut Housing Finance Authority](https://www.chfa.org)** | **[Legal Intern](https://jobright.ai/jobs/info/6b12e9da27e95e21ac714e5a?utm_campaign=1055&utm_source=git)** | Rocky Hill, CT, United States | Hybrid | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

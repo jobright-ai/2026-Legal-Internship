@@ -57,17 +57,18 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[At Home Care Hospice](https://athomecareandhospice.com)** | **[Intern-Compliance](https://jobright.ai/jobs/info/6ae493fbfb2cd420ace57dd5?utm_campaign=1055&utm_source=git)** | Louisville, KY, United States | On Site | Dec 07 |
 | **[Morgan Street Holdings](https://morganstreet.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b175283d3076a5cf9a9bc24?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 07 |
 | **[ASML](https://www.asml.com)** | **[Internship - US Legal & Compliance](https://jobright.ai/jobs/info/6b1337008871bada0e280a3b?utm_campaign=1055&utm_source=git)** | Chandler, AZ, United States | Hybrid | Dec 07 |
 | **[American Eagle Financial Credit Union](https://www.americaneagle.org/)** | **[Intern, Digital Banking Services](https://jobright.ai/jobs/info/6b132cff27e95e21ac717cd6?utm_campaign=1055&utm_source=git)** | East Hartford, CT, United States | On Site | Dec 07 |
 | **[Travelers](https://www.travelers.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6ae9f603a5966d341d02ba62?utm_campaign=1055&utm_source=git)** | Walnut Creek, CA, United States | Hybrid | Dec 07 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5e4ac55253f5d708a3?utm_campaign=1055&utm_source=git)** | Rancho Cordova, CA, United States | Hybrid | Dec 07 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6b173cffb9f85466568f4cc0?utm_campaign=1055&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 07 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5f0e027c0f3b3a8e7c?utm_campaign=1055&utm_source=git)** | Diamond Bar, CA, United States | Hybrid | Dec 07 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b73d9621c5b2839f4a8?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 07 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6adf7247c5c64fa3d9cbba17?utm_campaign=1055&utm_source=git)** | Orange, CA, United States | Hybrid | Dec 07 |
 | ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b7ad9621c5b2839f4af?utm_campaign=1055&utm_source=git)** | Walnut Creek, CA, United States | Hybrid | Dec 07 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5e4ac55253f5d708a3?utm_campaign=1055&utm_source=git)** | Rancho Cordova, CA, United States | Hybrid | Dec 07 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b73d9621c5b2839f4a8?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 07 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5f0e027c0f3b3a8e7c?utm_campaign=1055&utm_source=git)** | Diamond Bar, CA, United States | Hybrid | Dec 07 |
 | ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5e0e027c0f3b3a8e73?utm_campaign=1055&utm_source=git)** | Diamond Bar, CA, United States | Hybrid | Dec 07 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6adf7247c5c64fa3d9cbba17?utm_campaign=1055&utm_source=git)** | Orange, CA, United States | Hybrid | Dec 07 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6b173cffb9f85466568f4cc0?utm_campaign=1055&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 07 |
 | **[Bronx County District Attorney Office](https://www.bronxda.nyc.gov/html/home/home.shtml)** | **[Law School Summer (1L) Intern 2027](https://jobright.ai/jobs/info/6b173effd3076a5cf9a9b165?utm_campaign=1055&utm_source=git)** | Bronx, NY, United States | On Site | Dec 07 |
 | **[Regency Properties](https://regency-prop.com/)** | **[Lease Administration Intern](https://jobright.ai/jobs/info/6b173ebbde7588c096cb176a?utm_campaign=1055&utm_source=git)** | Evansville, IN, United States | On Site | Dec 07 |
 | **[NC Office of State Human Resources](https://oshr.nc.gov/)** | **[NC Court of Appeals Intern](https://jobright.ai/jobs/info/6b173d86846376c5e53ca031?utm_campaign=1055&utm_source=git)** | Mecklenburg County, NC, United States | On Site | Dec 07 |
@@ -78,7 +79,6 @@ For a complete list, click the following sortable link below:
 | **[Democratic Governors Association (DGA)](https://democraticgovernors.org)** | **[Spring 2027 Compliance Internship](https://jobright.ai/jobs/info/6b108fac8ada6a6f3d8d8da8?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | Remote | Dec 07 |
 | **[Michigan Advocacy Program](https://miadvocacy.org/)** | **[Michigan Legal Help 2027 Summer Law Clerkships](https://jobright.ai/jobs/info/6b171cecb9f85466568f34a4?utm_campaign=1055&utm_source=git)** | Michigan, United States | Remote | Dec 07 |
 | ↳ | **[Michigan Poverty Law Program 2027 Summer Law Clerkships](https://jobright.ai/jobs/info/6b171cdebacfefb9f725c832?utm_campaign=1055&utm_source=git)** | Ypsilanti, MI, United States | Remote | Dec 07 |
-| **[At Home Care Hospice](https://athomecareandhospice.com)** | **[Intern-Compliance](https://jobright.ai/jobs/info/6ae493fbfb2cd420ace57dd5?utm_campaign=1055&utm_source=git)** | Louisville, KY, United States | On Site | Dec 07 |
 | **[Schroders](https://www.schroders.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b170e76cdbb1ec8fa4ab011?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 07 |
 | **[City of Minneapolis](https://www.minneapolismn.gov/)** | **[Urban Scholar Internship - Law](https://jobright.ai/jobs/info/6b1709160e5f00f17d06a75b?utm_campaign=1055&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 07 |
 | **[The Clearing House](https://www.theclearinghouse.org)** | **[Legal Intern](https://jobright.ai/jobs/info/6b12e2ae64a918e3999f5e79?utm_campaign=1055&utm_source=git)** | New York City, NY, United States | Hybrid | Dec 07 |
@@ -126,7 +126,7 @@ For a complete list, click the following sortable link below:
 | **[Golden Hippo®](http://goldenhippomedia.com)** | **[Legal Intern, Contracts - Spring 2027](https://jobright.ai/jobs/info/6b146294741fcdbeaa471945?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 05 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)](https://jobright.ai/jobs/info/6adba9fa9e3e874dbfba11c5?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
 | ↳ | **[Summer Associate Internship (Enterprise Risk - Data Risk Governance)](https://jobright.ai/jobs/info/6abea9e88ff3fb9b3bc74f6a?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
-| ↳ | **[Summer Associate Internship (Enterprise Risk - Data Risk Governance)](https://jobright.ai/jobs/info/6aa168332f936e4a53dab834?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
+| ↳ | **[Summer Associate Internship (Enterprise Risk - Data Risk Governance)](https://jobright.ai/jobs/info/6aa16315dbc0e60e37e110eb?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
 | ↳ | **[Summer Associate Internship (Technical Risk Analyst - Security Regulatory Compliance)](https://jobright.ai/jobs/info/6aa168542f936e4a53dab853?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 05 |
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - Regulatory Products Intern](https://jobright.ai/jobs/info/6adbc32ec5c64fa3d9cb10a9?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 05 |
 | ↳ | **[Summer Internship Program 2027 - Market Regulation Intern](https://jobright.ai/jobs/info/6adbc32a46a8cabdc1ff4984?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 05 |

@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Forty Acres Foster Program](https://www.linkedin.com/company/112094725)** | **[Legal and Compliance Intern (Spring 2027)](https://jobright.ai/jobs/info/6b1a821f49662caa721ac0fe?utm_campaign=1055&utm_source=git)** | Austin, TX, United States | Remote | Dec 10 |
 | **[Booz Allen Hamilton](http://www.boozallen.com)** | **[University - Summer 27, Contracts Intern](https://jobright.ai/jobs/info/6b1a757633da2cbc90ec1389?utm_campaign=1055&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 10 |
 | **[Xtalks](http://www.xtalks.com/)** | **[Summer Intern - DSPV Compliance](https://jobright.ai/jobs/info/6b1a723656287530732d4c98?utm_campaign=1055&utm_source=git)** | Bridgewater, NJ, United States | Hybrid | Dec 10 |
 | **[Alliance Laundry Systems LLC](https://alliancelaundry.com/)** | **[Regulatory Compliance Intern](https://jobright.ai/jobs/info/6b0dbc00621caf01dbd9deb5?utm_campaign=1055&utm_source=git)** | Ripon, WI, United States | On Site | Dec 10 |
@@ -92,6 +93,7 @@ For a complete list, click the following sortable link below:
 | **[Amazon](https://amazon.com)** | **[Loss Prevention Specialist Intern 2027](https://jobright.ai/jobs/info/6aa1ff32ef23570cae2473d2?utm_campaign=1055&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 09 |
 | **[United Educators](https://www.ue.org/)** | **[Resolutions (Claims) Intern - Specialty Group](https://jobright.ai/jobs/info/6b11931da7230599b17d9053?utm_campaign=1055&utm_source=git)** | Bethesda, MD, United States | Hybrid | Dec 09 |
 | **[Berkshire Hathaway Homestate Companies - Workers Compensation Division](https://www.bhhc.com)** | **[Law Clerk](https://jobright.ai/jobs/info/6aa868b8930bff471a2a724a?utm_campaign=1055&utm_source=git)** | Omaha, NE, United States | On Site | Dec 09 |
+| **[State of Ohio](http://ohio.gov/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b1a84758bc4b81ca059b40e?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 09 |
 | **[Amazon](https://amazon.com)** | **[Loss Prevention Specialist Intern 2027](https://jobright.ai/jobs/info/6a85794a2f4f0014cae24d90?utm_campaign=1055&utm_source=git)** | Stockton, CA, United States | On Site | Dec 09 |
 | **[Vistra Corp.](https://vistracorp.com)** | **[Internship - Internal Audit SOX Compliance-1](https://jobright.ai/jobs/info/6afe077ff3e7976cc610b410?utm_campaign=1055&utm_source=git)** | Irving, TX, United States | On Site | Dec 09 |
 | **[Park National Bank](https://parknationalbank.com/)** | **[Internship- Legal](https://jobright.ai/jobs/info/6adfb54c065c4e77efafaa27?utm_campaign=1055&utm_source=git)** | Newark, OH, United States | Hybrid | Dec 09 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Munich Re](https://www.munichre.com)** | **[Cyber Underwriting Intern (TEST)](https://jobright.ai/jobs/info/6b1a21edb93830dd549358b7?utm_campaign=1055&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 07 |
 | **[At Home Care Hospice](https://athomecareandhospice.com)** | **[Intern-Compliance](https://jobright.ai/jobs/info/6ae493fbfb2cd420ace57dd5?utm_campaign=1055&utm_source=git)** | Louisville, KY, United States | On Site | Dec 07 |
 | **[Morgan Street Holdings](https://morganstreet.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b175283d3076a5cf9a9bc24?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 07 |
-| **[ASML](https://www.asml.com)** | **[Internship - US Legal & Compliance](https://jobright.ai/jobs/info/6b1337008871bada0e280a3b?utm_campaign=1055&utm_source=git)** | Chandler, AZ, United States | Hybrid | Dec 07 |
-| **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Summer Legal Intern](https://jobright.ai/jobs/info/6b16f39fcdbb1ec8fa4a9c09?utm_campaign=1055&utm_source=git)** | Wake County, North Carolina, United States | On Site | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

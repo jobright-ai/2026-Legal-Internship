@@ -57,9 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Kemper](http://kemper.com)** | **[Law Clerk Intern - Spring 2027](https://jobright.ai/jobs/info/6b1c372e90b92e4d0cd56694?utm_campaign=1055&utm_source=git)** | California, United States | Remote | Dec 11 |
-| ↳ | **[Law Clerk Intern - Spring 2027](https://jobright.ai/jobs/info/6b1b0d65cff1146cbfb49598?utm_campaign=1055&utm_source=git)** | Florida, United States | Remote | Dec 11 |
+| **[The Fishin' Company](https://fishincompany.com)** | **[Compliance & Corporate Responsibility Intern](https://jobright.ai/jobs/info/6b1c43405ce7b69084d9d193?utm_campaign=1055&utm_source=git)** | Fayetteville, AR, United States | On Site | Dec 11 |
+| **[ORIX Corporation USA](http://www.orix.com)** | **[Insurance Risk Management Intern](https://jobright.ai/jobs/info/6b1c418c5ce7b69084d9d0b4?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 11 |
+| **[Kemper](http://kemper.com)** | **[Law Clerk Intern - Spring 2027](https://jobright.ai/jobs/info/6b1b0d65cff1146cbfb49598?utm_campaign=1055&utm_source=git)** | Florida, United States | Remote | Dec 11 |
 | ↳ | **[Law Clerk Intern - Spring 2027](https://jobright.ai/jobs/info/6b1b482ccff1146cbfb4b235?utm_campaign=1055&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 11 |
+| ↳ | **[Law Clerk Intern - Spring 2027](https://jobright.ai/jobs/info/6b1c372e90b92e4d0cd56694?utm_campaign=1055&utm_source=git)** | California, United States | Remote | Dec 11 |
 | **[Lument](https://www.lument.com)** | **[Insurance Risk Management Intern](https://jobright.ai/jobs/info/6b1c385aca2a1f46a5943ac5?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 11 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Legal Intern](https://jobright.ai/jobs/info/6b16d5011b008128d0cd2c4f?utm_campaign=1055&utm_source=git)** | North Carolina, United States | Hybrid | Dec 11 |
 | **[University of Pikeville](http://www.upike.edu/)** | **[WS - Spring Term INTERNSHIP – Pike County Commonwealth’s Attorney’s Office Legal Assistant – IWS](https://jobright.ai/jobs/info/6b1c27c3959ce4f699bfa0f3?utm_campaign=1055&utm_source=git)** | Pikeville, KY, United States | On Site | Dec 11 |
@@ -93,8 +95,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Intern, Enterprise Risk Management](https://jobright.ai/jobs/info/6b1b064d49662caa721af588?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 10 |
 | **[AT&T](https://www.att.com/)** | **[External & Legislative Affairs Graduate Internships - Federal Regulatory & Public Policy](https://jobright.ai/jobs/info/6b1c1d0ec556152b40920894?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | On Site | Dec 10 |
 | **[Clune Construction Company](https://www.clunegc.com/)** | **[Risk Management Intern](https://jobright.ai/jobs/info/6b1b47b48bc4b81ca05a056c?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 10 |
-| **[International](https://www.international.com)** | **[Certification and Compliance intern](https://jobright.ai/jobs/info/6b1afb3a8a4d453428afeb5c?utm_campaign=1055&utm_source=git)** | Lisle, IL, United States | On Site | Dec 10 |
-| ↳ | **[Certification and Compliance Intern](https://jobright.ai/jobs/info/6b1a1e19cb7d2a9b3f64d9de?utm_campaign=1055&utm_source=git)** | Elmendorf, TX, United States | On Site | Dec 10 |
+| **[International](https://www.international.com)** | **[Certification and Compliance Intern](https://jobright.ai/jobs/info/6b1a1e19cb7d2a9b3f64d9de?utm_campaign=1055&utm_source=git)** | Elmendorf, TX, United States | On Site | Dec 10 |
+| ↳ | **[Certification and Compliance intern](https://jobright.ai/jobs/info/6b1afb3a8a4d453428afeb5c?utm_campaign=1055&utm_source=git)** | Lisle, IL, United States | On Site | Dec 10 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[ACC Research & Compliance Intern](https://jobright.ai/jobs/info/6b1afae74bab701e690ca632?utm_campaign=1055&utm_source=git)** | North Carolina, United States | Hybrid | Dec 10 |
 | **[Mackenzie Investments](https://www.mackenzieinvestments.com/)** | **[Summer Intern 2027 - Legal Department](https://jobright.ai/jobs/info/6b1b2aafcff1146cbfb4a4d4?utm_campaign=1055&utm_source=git)** | Greater Toronto Area, Ontario, Canada | Hybrid | Dec 10 |
 | ↳ | **[Summer Intern 2027 - Risk Department](https://jobright.ai/jobs/info/6b1b2a9633da2cbc90ec639a?utm_campaign=1055&utm_source=git)** | Greater Toronto Area, Ontario, Canada | Hybrid | Dec 10 |
@@ -121,7 +123,7 @@ For a complete list, click the following sortable link below:
 | **[UHS](https://uhs.com)** | **[Regulatory Reporting Intern*](https://jobright.ai/jobs/info/6b1abf148a4d453428afcc3a?utm_campaign=1055&utm_source=git)** | King of Prussia, PA, United States | Hybrid | Dec 10 |
 | **[iCapital](https://icapital.com)** | **[Risk Services - Summer 2027 Intern](https://jobright.ai/jobs/info/6afe07f78cffea7c97c8f815?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
 | **[Community Financial System, Inc.](https://communityfinancialsystem.com)** | **[FIU BSA Intern](https://jobright.ai/jobs/info/6b1b9f4cb035ba9030387bc4?utm_campaign=1055&utm_source=git)** | Syracuse, NY, United States | On Site | Dec 10 |
-| **[HDR](http://www.hdrinc.com)** | **[Stormwater Compliance Intern](https://jobright.ai/jobs/info/6ac3de518ff3fb9b3bc82afe?utm_campaign=1055&utm_source=git)** | Austin, TX, United States | On Site | Dec 10 |
+| **[HDR](http://www.hdrinc.com)** | **[Stormwater Compliance Intern](https://jobright.ai/jobs/info/6ac421e7064da25272e115b5?utm_campaign=1055&utm_source=git)** | Austin, TX, United States | On Site | Dec 10 |
 | **[TAIRC](https://www.tairc.com/)** | **[Privacy Counsel (Data Privacy Lawyer)](https://jobright.ai/jobs/info/6b1a97fcc431073053250bc9?utm_campaign=1055&utm_source=git)** | Indiana, United States | Remote | Dec 10 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Assistant Examiner Intern](https://jobright.ai/jobs/info/6aab00678e1bf0f764af7ceb?utm_campaign=1055&utm_source=git)** | Richmond, VA, United States | On Site | Dec 10 |
 | **[Alliance Laundry Systems LLC](https://alliancelaundry.com/)** | **[Regulatory Compliance Intern](https://jobright.ai/jobs/info/6b0dbc00621caf01dbd9deb5?utm_campaign=1055&utm_source=git)** | Ripon, WI, United States | On Site | Dec 10 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[State of Ohio](https://www.odh.ohio.gov/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b1b75f1e958dcd03488a039?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 09 |
 | **[NASTAD](https://www.nastad.org/)** | **[Intern, Legal Research (Summer 2027)](https://jobright.ai/jobs/info/6b1b6208cff1146cbfb4ba52?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 09 |
 | **[First American](http://www.firstam.com)** | **[Graduate Intern- Commercial Title Underwriting (Summer 2027)](https://jobright.ai/jobs/info/6ac3ee398ff3fb9b3bc83046?utm_campaign=1055&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 09 |
-| **[New York State Department of Financial Services](https://www.dfs.ny.gov)** | **[Entity Risk Management (ERM) Summer Intern](https://jobright.ai/jobs/info/6b1b7829e958dcd03488a0d3?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 09 |
-| **[National Indemnity Company](https://www.nationalindemnity.com/)** | **[Law Clerk](https://jobright.ai/jobs/info/6aa89caa3a9f0a4fe6f1a03f?utm_campaign=1055&utm_source=git)** | Omaha, NE, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

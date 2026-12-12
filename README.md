@@ -57,19 +57,20 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[BioSpace](http://www.biospace.com/)** | **[Intern, Regulatory Innovation](https://jobright.ai/jobs/info/6b1ce68dbe37db81c2bc981e?utm_campaign=1055&utm_source=git)** | Home, KS | Hybrid | Dec 11 |
 | **[Strive Solutions](strive-solutions.org)** | **[Compliance Intern](https://jobright.ai/jobs/info/6b1cc2a175a7562d0085e0e3?utm_campaign=1055&utm_source=git)** | Rockford, IL, United States | On Site | Dec 11 |
-| **[Lewis Energy Group](https://www.lewisenergy.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b1c8b9b90b92e4d0cd57e5d?utm_campaign=1055&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 11 |
+| **[Lewis Energy Group](https://www.lewisenergy.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b1c8566959ce4f699bfbd10?utm_campaign=1055&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 11 |
 | **[Investment Company Institute](http://www.ici.org)** | **[Independent Directors Council (“IDC”) Legal Intern Summer 2027](https://jobright.ai/jobs/info/6b1c607d75a7562d0085caf2?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 11 |
 | **[Saputo Inc.](http://www.saputo.com/)** | **[Intern, Procurement / Ariba Support](https://jobright.ai/jobs/info/6b1c758a75a7562d0085cfe6?utm_campaign=1055&utm_source=git)** | Saint-Laurent, QC, Canada | Hybrid | Dec 11 |
 | **[United Therapeutics Corporation](http://www.unither.com)** | **[Intern - Corporate Responsibility](https://jobright.ai/jobs/info/6b1ca7f8ca2a1f46a594599a?utm_campaign=1055&utm_source=git)** | Silver Spring, MD, United States | On Site | Dec 11 |
-| **[Travelers](https://www.travelers.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b73d9621c5b2839f4a8?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 11 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ae9f603a5966d341d02ba62?utm_campaign=1055&utm_source=git)** | Walnut Creek, CA, United States | Hybrid | Dec 11 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5f0e027c0f3b3a8e7c?utm_campaign=1055&utm_source=git)** | Diamond Bar, CA, United States | Hybrid | Dec 11 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6b1c80bac556152b4092271a?utm_campaign=1055&utm_source=git)** | Glendale, California, United States | Hybrid | Dec 11 |
+| **[Travelers](https://www.travelers.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b7ad9621c5b2839f4af?utm_campaign=1055&utm_source=git)** | Walnut Creek, CA, United States | Hybrid | Dec 11 |
 | ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5e0e027c0f3b3a8e73?utm_campaign=1055&utm_source=git)** | Diamond Bar, CA, United States | Hybrid | Dec 11 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5e4ac55253f5d708a3?utm_campaign=1055&utm_source=git)** | Rancho Cordova, CA, United States | Hybrid | Dec 11 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b7ad9621c5b2839f4af?utm_campaign=1055&utm_source=git)** | Walnut Creek, CA, United States | Hybrid | Dec 11 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5f0e027c0f3b3a8e7c?utm_campaign=1055&utm_source=git)** | Diamond Bar, CA, United States | Hybrid | Dec 11 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b73d9621c5b2839f4a8?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 11 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6b1c80bac556152b4092271a?utm_campaign=1055&utm_source=git)** | Glendale, California, United States | Hybrid | Dec 11 |
 | ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6adf7247c5c64fa3d9cbba17?utm_campaign=1055&utm_source=git)** | Orange, CA, United States | Hybrid | Dec 11 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ac40b5e4ac55253f5d708a3?utm_campaign=1055&utm_source=git)** | Rancho Cordova, CA, United States | Hybrid | Dec 11 |
+| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6ae9f603a5966d341d02ba62?utm_campaign=1055&utm_source=git)** | Walnut Creek, CA, United States | Hybrid | Dec 11 |
 | **[Great West Casualty Company](https://ssl.gwccnet.com)** | **[Corporate Legal Intern](https://jobright.ai/jobs/info/6aa9676d6d0edc2d91b097f2?utm_campaign=1055&utm_source=git)** | South Sioux City, NE, United States | On Site | Dec 11 |
 | **[International](https://www.international.com)** | **[Certification and Compliance Intern](https://jobright.ai/jobs/info/6b1a1e19cb7d2a9b3f64d9de?utm_campaign=1055&utm_source=git)** | Elmendorf, TX, United States | On Site | Dec 11 |
 | **[Merck](http://www.merck.com)** | **[2027 Future Talent Program – Corporate Legal Transactions – Intern](https://jobright.ai/jobs/info/6b1c609b75a7562d0085cb02?utm_campaign=1055&utm_source=git)** | Rahway, NJ, United States | Hybrid | Dec 11 |
@@ -102,7 +103,6 @@ For a complete list, click the following sortable link below:
 | **[S.R. Snodgrass, P.C.](http://srsnodgrass.com)** | **[Intern, Risk Advisory - Summer 2027, Conshohocken, PA](https://jobright.ai/jobs/info/6aff7d29dd029d798066ced2?utm_campaign=1055&utm_source=git)** | Conshohocken, PA, United States | Hybrid | Dec 11 |
 | **[Intuit](https://www.intuit.com)** | **[Summer 2027: Technical Compliance Manager Intern](https://jobright.ai/jobs/info/6ac5971d0e027c0f3b3afa42?utm_campaign=1055&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 11 |
 | **[TAIRC](https://www.tairc.com/)** | **[Regulatory Compliance Specialist](https://jobright.ai/jobs/info/6b1bd0368765b02ed79b501a?utm_campaign=1055&utm_source=git)** | Indiana, United States | Remote | Dec 11 |
-| **[Xtalks](http://www.xtalks.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b1bc16775a7562d0085a7af?utm_campaign=1055&utm_source=git)** | Hayward, CA, United States | On Site | Dec 11 |
 | **[TTM Technologies](https://www.ttm.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6aff5ee0aea17e3f50eb0034?utm_campaign=1055&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 11 |
 | **[LatinoJustice PRLDEF](https://www.latinojustice.org/en)** | **[2027 CLASP (Corporate Law Firm Alliance Summe](https://jobright.ai/jobs/info/6b1ba9d40f1f68b74100c080?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
 | **[HII](https://hii.com)** | **[2027 SUMMER COLLEGE INTERN - CONTRACTS & PRICING](https://jobright.ai/jobs/info/6b1ba3f62e0b99a6b33443ed?utm_campaign=1055&utm_source=git)** | Pascagoula, MS, United States | On Site | Dec 10 |
@@ -144,7 +144,7 @@ For a complete list, click the following sortable link below:
 | **[UHS](https://uhs.com)** | **[Regulatory Reporting Intern*](https://jobright.ai/jobs/info/6b1abf148a4d453428afcc3a?utm_campaign=1055&utm_source=git)** | King of Prussia, PA, United States | Hybrid | Dec 10 |
 | **[iCapital](https://icapital.com)** | **[Risk Services - Summer 2027 Intern](https://jobright.ai/jobs/info/6afe07f78cffea7c97c8f815?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
 | **[Community Financial System, Inc.](https://communityfinancialsystem.com)** | **[FIU BSA Intern](https://jobright.ai/jobs/info/6b1b9f4cb035ba9030387bc4?utm_campaign=1055&utm_source=git)** | Syracuse, NY, United States | On Site | Dec 10 |
-| **[HDR](http://www.hdrinc.com)** | **[Stormwater Compliance Intern](https://jobright.ai/jobs/info/6ac3d515064da25272e0fa73?utm_campaign=1055&utm_source=git)** | Austin, TX, United States | On Site | Dec 10 |
+| **[HDR](http://www.hdrinc.com)** | **[Stormwater Compliance Intern](https://jobright.ai/jobs/info/6ac421e7064da25272e115b5?utm_campaign=1055&utm_source=git)** | Austin, TX, United States | On Site | Dec 10 |
 | **[TAIRC](https://www.tairc.com/)** | **[Privacy Counsel (Data Privacy Lawyer)](https://jobright.ai/jobs/info/6b1a97fcc431073053250bc9?utm_campaign=1055&utm_source=git)** | Indiana, United States | Remote | Dec 10 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Assistant Examiner Intern](https://jobright.ai/jobs/info/6aab00678e1bf0f764af7ceb?utm_campaign=1055&utm_source=git)** | Richmond, VA, United States | On Site | Dec 10 |
 | **[Alliance Laundry Systems LLC](https://alliancelaundry.com/)** | **[Regulatory Compliance Intern](https://jobright.ai/jobs/info/6b0dbc00621caf01dbd9deb5?utm_campaign=1055&utm_source=git)** | Ripon, WI, United States | On Site | Dec 10 |
@@ -152,7 +152,7 @@ For a complete list, click the following sortable link below:
 | **[Playfly Sports](https://www.playfly.com/)** | **[Legal Intern (Spring)](https://jobright.ai/jobs/info/6af4bb9a2278454e18c38012?utm_campaign=1055&utm_source=git)** | Berwyn, PA, United States | Hybrid | Dec 09 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Corporate Risk and Broking (CRB)- Natural Resources -Internship - Houston - 2027](https://jobright.ai/jobs/info/6b1a277a18e1c1bd2ce4bbad?utm_campaign=1055&utm_source=git)** | Houston, Texas, United States | Hybrid | Dec 09 |
 | **[ACLU of Pennsylvania](https://www.aclupa.org/)** | **[Summer 2027 Legal Intern - First Year Law Student](https://jobright.ai/jobs/info/6b1a110cb5b265c4efdb9e2a?utm_campaign=1055&utm_source=git)** | Pittsburgh, PA, United States | Hybrid | Dec 09 |
-| **[Atlanta Housing](https://www.atlantahousing.org/)** | **[Legal Intern/Fellow](https://jobright.ai/jobs/info/6b1a11297bf664e5f2a2ca8e?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 09 |
+| **[Atlanta Housing](https://www.atlantahousing.org/)** | **[Legal Intern/Fellow](https://jobright.ai/jobs/info/6b1a18ac3f510bd6ac4e7ff1?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 09 |
 | **[North Carolina Justice Center](https://www.ncjustice.org/)** | **[2027 Legal Intern](https://jobright.ai/jobs/info/6b12f60427e95e21ac7156a7?utm_campaign=1055&utm_source=git)** | Raleigh, NC, United States | Hybrid | Dec 09 |
 | **[OpenSesame](http://www.OpenSesame.com)** | **[Legal Internship - Summer 2027](https://jobright.ai/jobs/info/6b0775a908b131a5c657aabb?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 09 |
 | **[Colorado Legal Services](http://www.coloradolegalservices.org/)** | **[Summer Law Student Internship – Low Income Taxpayer Clinic](https://jobright.ai/jobs/info/6b1a2c5747779124769ae133?utm_campaign=1055&utm_source=git)** | Denver, CO, United States | On Site | Dec 09 |

@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Davie](https://www.davie.ca)** | **[Legal student](https://jobright.ai/jobs/info/6b20425d4ae9a950287bc6d4?utm_campaign=1055&utm_source=git)** | Lévis, QC, Canada | On Site | Dec 14 |
 | **[Hedrick Gardner Kincheloe & Garofalo LLP](http://hedrickgardner.com)** | **[2028 Summer Law Clerk](https://jobright.ai/jobs/info/6b2077e98c0267a494464906?utm_campaign=1055&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 14 |
 | **[Advantest](http://www.advantest.com/)** | **[Summer Legal Intern](https://jobright.ai/jobs/info/6b2074b60f54700d3388f3fb?utm_campaign=1055&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 14 |
 | **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[Litigation Intern - Undergraduate Internship – Summer 2027](https://jobright.ai/jobs/info/6b0f392cf9455b0083ac0202?utm_campaign=1055&utm_source=git)** | Mooresville, NC, United States | On Site | Dec 14 |
@@ -66,7 +67,6 @@ For a complete list, click the following sortable link below:
 | **[Moskowitz Legal Group, LLP](http://moskowitzlegalgroup.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b2050ae0f54700d3388e736?utm_campaign=1055&utm_source=git)** | Hewlett, New York, United States | On Site | Dec 14 |
 | **[Pilot Company](http://www.pilotflyingj.com)** | **[Program Intern, Enterprise Risk Management](https://jobright.ai/jobs/info/6aa076b9a2266b538d2308d6?utm_campaign=1055&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 14 |
 | **[Calamos Investments](http://www.calamos.com/)** | **[Legal & Real Estate Intern](https://jobright.ai/jobs/info/6b2047da0f54700d3388e451?utm_campaign=1055&utm_source=git)** | Naperville, IL, United States | On Site | Dec 14 |
-| **[Davie](https://www.davie.ca)** | **[Legal student](https://jobright.ai/jobs/info/6b20425d4ae9a950287bc6d4?utm_campaign=1055&utm_source=git)** | Lévis, QC, Canada | On Site | Dec 14 |
 | **[KENT WORLDWIDE](https://kentww.com)** | **[CORPORATE LEGAL INTERN](https://jobright.ai/jobs/info/6b203f9eb85f755e2216dc44?utm_campaign=1055&utm_source=git)** | Muscatine, IA, United States | On Site | Dec 14 |
 | **[Jimerson Birr](https://www.jimersonfirm.com)** | **[1L 2027 Summer Associate](https://jobright.ai/jobs/info/6b203cedb85f755e2216db81?utm_campaign=1055&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 14 |
 | **[The Port of Virginia](https://www.portofvirginia.com/)** | **[Intern](https://jobright.ai/jobs/info/6b203c300f54700d3388e0a8?utm_campaign=1055&utm_source=git)** | Portsmouth, VA, United States | On Site | Dec 14 |
@@ -111,10 +111,10 @@ For a complete list, click the following sortable link below:
 | **[Mackenzie Investments](https://www.mackenzieinvestments.com/)** | **[Summer Intern 2027 - Asset Management Compliance (Toronto Office)](https://jobright.ai/jobs/info/6b1f73fbe336e7f922a29e20?utm_campaign=1055&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 13 |
 | **[Pennsylvania Auditor General](https://paauditor.gov)** | **[Legal Intern](https://jobright.ai/jobs/info/6b202042cc9b43b09beb3d65?utm_campaign=1055&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 13 |
 | **[Travelers](https://www.travelers.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b20316722255db1d5b2a412?utm_campaign=1055&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 13 |
-| **[Santander US](https://www.santanderbank.com)** | **[2027 Legal Summer Associate - Boston](https://jobright.ai/jobs/info/6b2038025db7d5b78193b2c0?utm_campaign=1055&utm_source=git)** | Boston, MA, United States | On Site | Dec 13 |
-| ↳ | **[2027 Legal Summer Associate - New York](https://jobright.ai/jobs/info/6b2037eab85f755e2216da22?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 13 |
-| **[Santander](https://www.santander.com)** | **[2027 Legal Summer Associate - Boston](https://jobright.ai/jobs/info/6b2018375db7d5b78193a661?utm_campaign=1055&utm_source=git)** | Boston, MA, United States | On Site | Dec 13 |
-| ↳ | **[2027 Legal Summer Associate - New York](https://jobright.ai/jobs/info/6b205165e8907145b65b6419?utm_campaign=1055&utm_source=git)** | New York City, NY, United States | On Site | Dec 13 |
+| **[Santander US](https://www.santanderbank.com)** | **[2027 Legal Summer Associate - New York](https://jobright.ai/jobs/info/6b2037eab85f755e2216da22?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 13 |
+| ↳ | **[2027 Legal Summer Associate - Boston](https://jobright.ai/jobs/info/6b2038025db7d5b78193b2c0?utm_campaign=1055&utm_source=git)** | Boston, MA, United States | On Site | Dec 13 |
+| **[Santander](https://www.santander.com)** | **[2027 Legal Summer Associate - New York](https://jobright.ai/jobs/info/6b205165e8907145b65b6419?utm_campaign=1055&utm_source=git)** | New York City, NY, United States | On Site | Dec 13 |
+| ↳ | **[2027 Legal Summer Associate - Boston](https://jobright.ai/jobs/info/6b2018375db7d5b78193a661?utm_campaign=1055&utm_source=git)** | Boston, MA, United States | On Site | Dec 13 |
 | **[Philips](https://www.philips.com)** | **[Intern - Regulatory Affairs - Minneapolis, MN – Summer 2027](https://jobright.ai/jobs/info/6b204d9be8907145b65b62a4?utm_campaign=1055&utm_source=git)** | Plymouth, MN, United States | On Site | Dec 13 |
 | **[Office of the Comptroller of the Commonwealth of Massachusetts](https://macomptroller.org)** | **[Law Student Internship – Summer 2027](https://jobright.ai/jobs/info/6b2055088c0267a494463ce2?utm_campaign=1055&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 13 |
 | **[IG Gestion de patrimoine](https://www.ig.ca/fr)** | **[Summer 2027 Intern - Compliance (Winnipeg Office)](https://jobright.ai/jobs/info/6b205af7e8907145b65b68b4?utm_campaign=1055&utm_source=git)** | Winnipeg, MB, Canada | Hybrid | Dec 13 |
@@ -151,10 +151,10 @@ For a complete list, click the following sortable link below:
 | **[BDO USA](https://www.bdo.com/)** | **[Advisory Intern, Forensics, Claims Recovery - Summer 2027 (Chicago, Dallas, Grand Rapids)](https://jobright.ai/jobs/info/6ae3c2edfb2cd420ace53e07?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 12 |
 | **[Travelers](https://www.travelers.com/)** | **[Risk Control Intern](https://jobright.ai/jobs/info/6b016e00505c87ccb3a2d23c?utm_campaign=1055&utm_source=git)** | Irvine, CA, United States | On Site | Dec 12 |
 | ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4a0c6d45dc30fb7d30b6f?utm_campaign=1055&utm_source=git)** | Richardson, TX, United States | Hybrid | Dec 12 |
-| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4961cd45dc30fb7d306b7?utm_campaign=1055&utm_source=git)** | Irvine, CA, United States | Hybrid | Dec 12 |
-| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4a0d077c09cb3bd4ad453?utm_campaign=1055&utm_source=git)** | St. Paul, MN, United States | Hybrid | Dec 12 |
-| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4961bfb2cd420ace57ee0?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 12 |
 | ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6af1e87b905985ccaa406979?utm_campaign=1055&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 12 |
 | ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4961677c09cb3bd4acfb3?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Dec 12 |
+| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4961bfb2cd420ace57ee0?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 12 |
+| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4961cd45dc30fb7d306b7?utm_campaign=1055&utm_source=git)** | Irvine, CA, United States | Hybrid | Dec 12 |
+| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4a0d077c09cb3bd4ad453?utm_campaign=1055&utm_source=git)** | St. Paul, MN, United States | Hybrid | Dec 12 |
 | **[Brennan Center for Justice](http://www.brennancenter.org/)** | **[Summer 2027 Liberty and National Security Legal Internship - NYC and DC](https://jobright.ai/jobs/info/6ac08536d9621c5b28397ea8?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

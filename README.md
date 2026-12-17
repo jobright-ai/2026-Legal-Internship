@@ -57,9 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Strive Solutions](strive-solutions.org)** | **[Compliance Intern](https://jobright.ai/jobs/info/6b2351081088b4cc18e4894f?utm_campaign=1055&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 16 |
 | **[Illinois Legal Aid Online](https://www.illinoislegalaid.org/)** | **[Summer 2027 Legal Aid Internships](https://jobright.ai/jobs/info/6b2333e5a6f00505d4e66edf?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 16 |
 | **[Commonwealth of Kentucky](https://careers.ky.gov/)** | **[Team Kentucky Internship Program - Health & Family Services - Office of Legal Services](https://jobright.ai/jobs/info/6afa9d219f4a6de7cc39777c?utm_campaign=1055&utm_source=git)** | Frankfort, KY, United States | On Site | Dec 16 |
-| **[State of Missouri](http://mo.gov)** | **[Law Student Legal Intern - Missouri State Public Defender System Summer 2027](https://jobright.ai/jobs/info/6b22f82c93b485be5434353d?utm_campaign=1055&utm_source=git)** | Missouri, United States | On Site | Dec 16 |
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Concessions](https://jobright.ai/jobs/info/6b22ef43a6f00505d4e64567?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 | ↳ | **[Summer Intern, Commercial Leasing](https://jobright.ai/jobs/info/6b230b6ad650a1260a42a0c9?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[Symetra](http://www.symetra.com)** | **[2027 Law & Compliance Summer Internship - Remote](https://jobright.ai/jobs/info/6b22e97f665b591caac3e394?utm_campaign=1055&utm_source=git)** | Washington, United States | Remote | Dec 16 |
@@ -100,9 +100,10 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Legal Internship](https://jobright.ai/jobs/info/6b131e9527e95e21ac71726e?utm_campaign=1055&utm_source=git)** | Maryville, TN, United States | On Site | Dec 16 |
 | **[Arcadis](http://www.arcadis.com)** | **[Gateway Legal Intern](https://jobright.ai/jobs/info/6aeb29caa0b134121d99786f?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[Equitable](https://equitable.com/)** | **[2027 Summer Intern – Legal Compliance & Financial Crime](https://jobright.ai/jobs/info/6b06065e45a65b5da366d9a3?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
+| **[B. Braun Medical Inc. (US)](http://www.bbraunusa.com)** | **[B Braun PA Regulatory Affairs Intern - Data & AI Analytics (Summer 2027 Internship Program)](https://jobright.ai/jobs/info/6b23432a1088b4cc18e48553?utm_campaign=1055&utm_source=git)** | Center Valley, PA, United States | On Site | Dec 16 |
 | **[Oakland County, Michigan Government](https://www.oakgov.com/)** | **[Law Clerk Intern- Corporation Counsel](https://jobright.ai/jobs/info/6b06994d780d96a5ccba5e27?utm_campaign=1055&utm_source=git)** | Pontiac, MI, United States | On Site | Dec 16 |
-| **[Amgen](http://www.amgen.com)** | **[Grad Intern - Regulatory Writing (Summer 2027)](https://jobright.ai/jobs/info/6b203f935db7d5b78193b4eb?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 16 |
-| ↳ | **[Grad Intern Regulatory Science (Summer 2027)](https://jobright.ai/jobs/info/6b203f91b85f755e2216dc3c?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 16 |
+| **[Amgen](http://www.amgen.com)** | **[Grad Intern Regulatory Science (Summer 2027)](https://jobright.ai/jobs/info/6b203f91b85f755e2216dc3c?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 16 |
+| ↳ | **[Grad Intern - Regulatory Writing (Summer 2027)](https://jobright.ai/jobs/info/6b203f935db7d5b78193b4eb?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 16 |
 | **[Santander US](https://www.santanderbank.com)** | **[2027 Legal Summer Associate - New York](https://jobright.ai/jobs/info/6b2037eab85f755e2216da22?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 16 |
 | ↳ | **[2027 Legal Summer Associate - Boston](https://jobright.ai/jobs/info/6b2038025db7d5b78193b2c0?utm_campaign=1055&utm_source=git)** | Boston, MA, United States | On Site | Dec 16 |
 | **[Planned Parenthood Federation of America](http://www.plannedparenthood.org/)** | **[Litigation Intern](https://jobright.ai/jobs/info/6b05f2b03e56157448ed210a?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
@@ -110,6 +111,7 @@ For a complete list, click the following sortable link below:
 | **[BDO USA](https://www.bdo.com/)** | **[Assurance Intern, Third Party Attestation - Summer 2027 (Dallas)](https://jobright.ai/jobs/info/6acd3523d113c967e3c7caf8?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 16 |
 | **[MSG Rangers](https://www.msgrangers.com/)** | **[Legal - Summer 2027 Graduate Student Associate](https://jobright.ai/jobs/info/6b0ede9a8da39f9dd1b93a03?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 16 |
 | **[Chiesi USA, Inc.](http://www.chiesiusa.com)** | **[Intern, Compliance Analyst - Summer 2027](https://jobright.ai/jobs/info/6b225122133f06fbbf4dc3e0?utm_campaign=1055&utm_source=git)** | Cary, NC, United States | Hybrid | Dec 15 |
+| **[State of Missouri](http://mo.gov)** | **[Law Student Legal Intern - Missouri State Public Defender System Summer 2027](https://jobright.ai/jobs/info/6b22f82c93b485be5434353d?utm_campaign=1055&utm_source=git)** | Missouri, United States | On Site | Dec 15 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6adfb3d99e3e874dbfbaf40f?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 15 |
 | **[Bunge](http://www.bunge.com)** | **[Compliance Intern (Legal)](https://jobright.ai/jobs/info/6b21a6d23e9ec7da8310ce6a?utm_campaign=1055&utm_source=git)** | Chesterfield, MO, United States | On Site | Dec 15 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Legislative Legal Services Intern](https://jobright.ai/jobs/info/6ab46f5855e9168cf5ea6551?utm_campaign=1055&utm_source=git)** | Denver, CO, United States | On Site | Dec 15 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Law Offices of Sabrina Li, P.C.](https://www.sabrinali.law)** | **[Bilingual Legal Intern (Mandarin)](https://jobright.ai/jobs/info/6b21657a1622c669628f9b7b?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
 | ↳ | **[Bilingual Legal Intern (Mandarin)](https://jobright.ai/jobs/info/6b21653e7f1a1669054ce97c?utm_campaign=1055&utm_source=git)** | Pasadena, CA, United States | On Site | Dec 15 |
 | **[Benesch](https://www.benesch.com)** | **[Civil Internship](https://jobright.ai/jobs/info/6ab0ab39dd960b415641968c?utm_campaign=1055&utm_source=git)** | Denver, CO, United States | On Site | Dec 15 |
-| **[Southern Environmental Law Center](https://southernenvironment.org)** | **[2L Summer Legal Intern](https://jobright.ai/jobs/info/6b215ba0f16ddea9fb4bdcf6?utm_campaign=1055&utm_source=git)** | Birmingham, AL, United States | Hybrid | Dec 15 |
-| **[Oceaneering](http://www.oceaneering.com/)** | **[2027 Contracts Intern](https://jobright.ai/jobs/info/6b04c29958147eafa2995fe5?utm_campaign=1055&utm_source=git)** | Hanover, MD, United States | Hybrid | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

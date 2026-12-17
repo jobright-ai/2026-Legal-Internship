@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Saab, Inc.](https://www.saab.com/markets/united-states)** | **[Co-Op, Contracts Summer 2027](https://jobright.ai/jobs/info/6ab1c71cf9692ca98b04bc65?utm_campaign=1055&utm_source=git)** | East Syracuse, NY, United States | On Site | Dec 17 |
+| **[Westinghouse Electric Company](http://www.westinghousenuclear.com)** | **[Summer Intern - Compliance](https://jobright.ai/jobs/info/6af8228142ae65e2c8f3b05a?utm_campaign=1055&utm_source=git)** | Cranberry Township, PA, United States | On Site | Dec 17 |
 | **[Five Star Bank](https://www.five-starbank.com)** | **[Summer Associate - Governance, Info Security, Risk & Compliance](https://jobright.ai/jobs/info/6ae9313d03f4a1104b25a669?utm_campaign=1055&utm_source=git)** | Rochester, NY, United States | Hybrid | Dec 17 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6adfb3d99e3e874dbfbaf40f?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 16 |
 | **[International Rescue Committee](http://www.rescue.org)** | **[Immigration Intern](https://jobright.ai/jobs/info/6b123c38cb4e76ecee63eb7b?utm_campaign=1055&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 16 |
@@ -88,6 +90,7 @@ For a complete list, click the following sortable link below:
 | **[M Booth](http://www.mbooth.com)** | **[Winter/Spring Intern, Corporate Affairs](https://jobright.ai/jobs/info/6b22f5a4a6f00505d4e6496b?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 16 |
 | **[Harmony Biosciences](https://www.harmonybiosciences.com)** | **[Summer Intern - Regulatory Affairs](https://jobright.ai/jobs/info/6b22f33c93b485be54343142?utm_campaign=1055&utm_source=git)** | Plymouth Meeting, PA, United States | On Site | Dec 16 |
 | **[First American](http://www.firstam.com)** | **[Commercial Title Underwriting Graduate Intern (Summer 2027)](https://jobright.ai/jobs/info/6acd60e8a56e5406e57c11e7?utm_campaign=1055&utm_source=git)** | Clayton, MO, United States | On Site | Dec 16 |
+| **[Hill's Pet Nutrition](https://www.hillspet.com)** | **[Regulatory Affairs Summer Intern](https://jobright.ai/jobs/info/6ab1498232552369083e1118?utm_campaign=1055&utm_source=git)** | Topeka, KS, United States | On Site | Dec 16 |
 | **[Lockheed Martin](https://www.lockheedmartin.com)** | **[Contracts Mgmt Asc - Intern](https://jobright.ai/jobs/info/6b22ccada6f00505d4e6266b?utm_campaign=1055&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 16 |
 | **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[Summer Intern - Legal Compliance & Integrity](https://jobright.ai/jobs/info/6b05faa3460ce5352ae3d333?utm_campaign=1055&utm_source=git)** | Ridgefield, CT, United States | Hybrid | Dec 16 |
 | ↳ | **[Summer Legal Law School Intern](https://jobright.ai/jobs/info/6b05faba0e7eacd1ea645054?utm_campaign=1055&utm_source=git)** | Ridgefield, CT, United States | Hybrid | Dec 16 |
@@ -127,8 +130,8 @@ For a complete list, click the following sortable link below:
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - FSSA - Office of the General Counsel Job Details / State of Indiana](https://jobright.ai/jobs/info/6b22f899a6f00505d4e64d04?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 15 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Unpaid Legal Intern (Summer 2027 Cohort Passaic Vicinage)](https://jobright.ai/jobs/info/6afb13b97f9ead6668e9df47?utm_campaign=1055&utm_source=git)** | Paterson, NJ, United States | On Site | Dec 15 |
 | ↳ | **[Legal Extern 2027](https://jobright.ai/jobs/info/6b21c00f1622c669628fe015?utm_campaign=1055&utm_source=git)** | Alamogordo, NM, United States | On Site | Dec 15 |
-| **[Draper](https://www.draper.com)** | **[Contracts Closeout Intern (Summer 2027)](https://jobright.ai/jobs/info/6b21990cf16ddea9fb4c0b59?utm_campaign=1055&utm_source=git)** | Cambridge, MA, United States | Hybrid | Dec 15 |
-| ↳ | **[Contracts Intern (Summer 2027)](https://jobright.ai/jobs/info/6b219946232bf49fe2e739f2?utm_campaign=1055&utm_source=git)** | Cambridge, MA, United States | Hybrid | Dec 15 |
+| **[Draper](https://www.draper.com)** | **[Contracts Intern (Summer 2027)](https://jobright.ai/jobs/info/6b219946232bf49fe2e739f2?utm_campaign=1055&utm_source=git)** | Cambridge, MA, United States | Hybrid | Dec 15 |
+| ↳ | **[Contracts Closeout Intern (Summer 2027)](https://jobright.ai/jobs/info/6b21990cf16ddea9fb4c0b59?utm_campaign=1055&utm_source=git)** | Cambridge, MA, United States | Hybrid | Dec 15 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Intern (Spring/Summer)](https://jobright.ai/jobs/info/6ab16b0af9692ca98b049773?utm_campaign=1055&utm_source=git)** | Macon, GA, United States | On Site | Dec 15 |
 | ↳ | **[Bar Card Intern - District Attorney - Criminal](https://jobright.ai/jobs/info/6a0a2e52939a5f01db961459?utm_campaign=1055&utm_source=git)** | Denton, TX | On Site | Dec 15 |
 | **[Axos Bank](https://www.axosbank.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b21c3603e9ec7da8310e145?utm_campaign=1055&utm_source=git)** | San Diego, CA, United States | On Site | Dec 15 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[University of Pikeville](http://www.upike.edu/)** | **[WS - Spring Term INTERNSHIP – Pike County Department of Public Advocacy - Pikeville Trials Office - Legal Assistant – IWS](https://jobright.ai/jobs/info/6b2152233313803f2057bee0?utm_campaign=1055&utm_source=git)** | Pikeville, KY, United States | On Site | Dec 15 |
 | **[MacArthur Justice Center (MJC)](https://www.macarthurjustice.org)** | **[Law Clerk Intern - Summer 2027](https://jobright.ai/jobs/info/6ad91545950ef68d5184dd4a?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 15 |
 | **[Law Offices of Sabrina Li, P.C.](https://www.sabrinali.law)** | **[Bilingual Legal Intern (Mandarin)](https://jobright.ai/jobs/info/6b21657a1622c669628f9b7b?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
-| ↳ | **[Bilingual Legal Intern (Mandarin)](https://jobright.ai/jobs/info/6b21653e7f1a1669054ce97c?utm_campaign=1055&utm_source=git)** | Pasadena, CA, United States | On Site | Dec 15 |
-| **[Benesch](https://www.benesch.com)** | **[Civil Internship](https://jobright.ai/jobs/info/6ab0ab39dd960b415641968c?utm_campaign=1055&utm_source=git)** | Denver, CO, United States | On Site | Dec 15 |
-| **[Southern Environmental Law Center](https://southernenvironment.org)** | **[2L Summer Legal Intern](https://jobright.ai/jobs/info/6b215ba0f16ddea9fb4bdcf6?utm_campaign=1055&utm_source=git)** | Birmingham, AL, United States | Hybrid | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

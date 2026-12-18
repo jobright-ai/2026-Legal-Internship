@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Amgen](http://www.amgen.com)** | **[Grad Intern - Regulatory Writing (Summer 2027)](https://jobright.ai/jobs/info/6b203f935db7d5b78193b4eb?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
+| ↳ | **[Grad Intern Regulatory Science (Summer 2027)](https://jobright.ai/jobs/info/6b203f91b85f755e2216dc3c?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
+| ↳ | **[Graduate Intern - Regulatory Affairs - Obesity](https://jobright.ai/jobs/info/6b1c5a2f4818b9566e319a40?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
+| **[Thomas J. Henry Law](http://thomasjhenrylaw.com)** | **[1L Summer Associate](https://jobright.ai/jobs/info/6adaf916cb58d64fcd371f3b?utm_campaign=1055&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 18 |
 | **[Baker Tilly](https://www.bakertilly.global/)** | **[Summer 2027 Legal Intern](https://jobright.ai/jobs/info/6b24ce69dede5efba584d458?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 18 |
 | **[Highmark Health](https://www.highmarkhealth.org/hmk)** | **[Summer 2027 Enterprise Risk Strategy Undergraduate Intern](https://jobright.ai/jobs/info/6ad67f4e54bbabbab06f8d13?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Timekeeping &amp; Labor Compliance](https://jobright.ai/jobs/info/6aed5628c3da5933b8136a1f?utm_campaign=1055&utm_source=git)** | San Diego, CA, United States | On Site | Dec 17 |
@@ -77,7 +81,7 @@ For a complete list, click the following sortable link below:
 | **[Zayo Group](http://www.zayo.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b22d68c665b591caac3cd58?utm_campaign=1055&utm_source=git)** | Denver, CO, United States | On Site | Dec 17 |
 | **[TAIRC](https://www.tairc.com/)** | **[Regulatory Compliance Specialist](https://jobright.ai/jobs/info/6b24624479cb96bfd8bf2b6d?utm_campaign=1055&utm_source=git)** | Indiana, United States | Remote | Dec 17 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Summer 2027 Law Clerk for Attorney General & First Assistant Attorney General, Seattle](https://jobright.ai/jobs/info/6b242a98e1324869ae9fd885?utm_campaign=1055&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 17 |
-| **[State of South Dakota](https://dss.sd.gov)** | **[Intern - Legal Assistant (Summer)](https://jobright.ai/jobs/info/6b2415b679cb96bfd8bf0453?utm_campaign=1055&utm_source=git)** | Pierre, SD, United States | On Site | Dec 17 |
+| **[State of South Dakota](https://doh.sd.gov/)** | **[Intern - Legal Assistant (Summer)](https://jobright.ai/jobs/info/6b2415b679cb96bfd8bf0453?utm_campaign=1055&utm_source=git)** | Pierre, SD, United States | On Site | Dec 17 |
 | **[NAVY EXCHANGE SERVICE COMMAND (NEXCOM)](https://www.mynavyexchange.com)** | **[INTERN (FACILITIES/CONTRACTING)](https://jobright.ai/jobs/info/6b11c50d3e3468f6f3dbae51?utm_campaign=1055&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 17 |
 | **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Summer 2027 Legal Intern](https://jobright.ai/jobs/info/6b243d2f4f423626a864d7ec?utm_campaign=1055&utm_source=git)** | Richmond, VA, United States | On Site | Dec 17 |
 | **[Fish & Richardson P.C.](http://www.fr.com/)** | **[2027 1L Patent Litigation Summer Associate with 1L Fellowship (JD Class 2029)](https://jobright.ai/jobs/info/6ad0cc67e2d41540d4a6bb91?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | On Site | Dec 17 |
@@ -93,8 +97,8 @@ For a complete list, click the following sortable link below:
 | **[Ogletree Deakins](http://www.ogletreedeakins.com)** | **[2027 1L Summer Associate (Las Vegas, NV)](https://jobright.ai/jobs/info/6b1c1fd34818b9566e3187c5?utm_campaign=1055&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 17 |
 | **[Xometry](https://www.xometry.com)** | **[Corporate Summer Law Clerk](https://jobright.ai/jobs/info/6b23f9ce155d4348d2e2ae83?utm_campaign=1055&utm_source=git)** | North Bethesda, MD, United States | Hybrid | Dec 17 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Certified Graduate Intern](https://jobright.ai/jobs/info/6b24005179cb96bfd8bef50e?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 17 |
-| **[Allyn International](http://allynintl.com)** | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6b074bc6fbcb892eea5e2296?utm_campaign=1055&utm_source=git)** | Glenville, NY, United States | On Site | Dec 17 |
-| ↳ | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6b074c33fbcb892eea5e22c8?utm_campaign=1055&utm_source=git)** | Fort Myers, FL, United States | On Site | Dec 17 |
+| **[Allyn International](http://allynintl.com)** | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6b074c33fbcb892eea5e22c8?utm_campaign=1055&utm_source=git)** | Fort Myers, FL, United States | On Site | Dec 17 |
+| ↳ | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6b074bc6fbcb892eea5e2296?utm_campaign=1055&utm_source=git)** | Glenville, NY, United States | On Site | Dec 17 |
 | **[Atlanta Housing](https://www.atlantahousing.org/)** | **[Legal Intern/Fellow](https://jobright.ai/jobs/info/6b1a11297bf664e5f2a2ca8e?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 17 |
 | **[Children's Law Center](http://www.childrenslawcenter.org)** | **[Paralegal Internship (Summer 2027)](https://jobright.ai/jobs/info/6b23ffc8426e365208322dcd?utm_campaign=1055&utm_source=git)** | Brooklyn, NY, United States | Hybrid | Dec 17 |
 | ↳ | **[Law Student Internship, Appellate/Writing (Summer 2027)](https://jobright.ai/jobs/info/6b23ffba79cb96bfd8bef4af?utm_campaign=1055&utm_source=git)** | Brooklyn, NY, United States | Hybrid | Dec 17 |
@@ -151,10 +155,6 @@ For a complete list, click the following sortable link below:
 | **[Lockheed Martin](https://www.lockheedmartin.com)** | **[Contracts Mgmt Asc - Intern](https://jobright.ai/jobs/info/6b22ccada6f00505d4e6266b?utm_campaign=1055&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 16 |
 | **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[Summer Intern - Legal Compliance & Integrity](https://jobright.ai/jobs/info/6b05faa3460ce5352ae3d333?utm_campaign=1055&utm_source=git)** | Ridgefield, CT, United States | Hybrid | Dec 16 |
 | ↳ | **[Summer Legal Law School Intern](https://jobright.ai/jobs/info/6b05faba0e7eacd1ea645054?utm_campaign=1055&utm_source=git)** | Ridgefield, CT, United States | Hybrid | Dec 16 |
-| **[Autodesk](http://www.autodesk.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b229e50a6f00505d4e607d4?utm_campaign=1055&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 16 |
+| **[Autodesk](http://www.autodesk.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b229e4ed650a1260a425279?utm_campaign=1055&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 16 |
 | **[PACCAR](http://www.paccar.com/)** | **[Financial Rotational Intern - Summer 2027](https://jobright.ai/jobs/info/6b22b1e793b485be5433fb6b?utm_campaign=1055&utm_source=git)** | Lewisville, TX, United States | On Site | Dec 16 |
-| **[LWCC](https://www.lwcc.com/)** | **[Law Clerks 2027](https://jobright.ai/jobs/info/6b22c501714c4b0694cee2ff?utm_campaign=1055&utm_source=git)** | Baton Rouge, Louisiana, United States | On Site | Dec 16 |
-| **[Fellowes Brands](http://www.fellowes.com/us/en/Pages/default.aspx)** | **[Legal Intern](https://jobright.ai/jobs/info/6b2206ec2e127b514c319f85?utm_campaign=1055&utm_source=git)** | Itasca, IL, United States | Hybrid | Dec 16 |
-| **[Novacore](https://novacore.com)** | **[Compliance (Insurance) Intern](https://jobright.ai/jobs/info/6ae8c4296c51033758f429b5?utm_campaign=1055&utm_source=git)** | Conshohocken, PA, United States | Hybrid | Dec 16 |
-| **[Diversified Energy Company](https://www.div.energy/)** | **[2027 Summer Intern- Land (OKC)](https://jobright.ai/jobs/info/6b1c234990b92e4d0cd55ef3?utm_campaign=1055&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

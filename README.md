@@ -57,7 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Fish & Richardson P.C.](http://www.fr.com/)** | **[2027 1L Patent Litigation Summer Associate with 1L Fellowship (JD Class 2029)](https://jobright.ai/jobs/info/6ad0ae35fe4980b99fedcdc0?utm_campaign=1055&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 19 |
+| **[Fish & Richardson P.C.](http://www.fr.com/)** | **[2027 1L Patent Litigation Summer Associate with 1L Fellowship (JD Class 2029)](https://jobright.ai/jobs/info/6ad0cc8218608b6f36f7f010?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 19 |
+| ↳ | **[2027 1L Patent Litigation Summer Associate with 1L Fellowship (JD Class 2029)](https://jobright.ai/jobs/info/6ad0ae35fe4980b99fedcdc0?utm_campaign=1055&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 19 |
 | **[CN](http://www.cn.ca)** | **[Intern-Stage Legal - Affaires juridiques](https://jobright.ai/jobs/info/6b26bd18095adb918528a53a?utm_campaign=1055&utm_source=git)** | Homewood, IL, United States | Hybrid | Dec 19 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Contracts Intern, Summer 2027 (Cedar Rapids, IA)](https://jobright.ai/jobs/info/6b08f53a700f378d64866e7c?utm_campaign=1055&utm_source=git)** | Cedar Rapids, IA, United States | On Site | Dec 19 |
 | **[Metrea](https://www.metrea.aero)** | **[Global Trade Compliance Intern](https://jobright.ai/jobs/info/6aece1b5465e3d2371382805?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | On Site | Dec 19 |
@@ -69,8 +70,8 @@ For a complete list, click the following sortable link below:
 | **[Micron Technology](http://www.micron.com)** | **[Intern - Micron Legal](https://jobright.ai/jobs/info/6b256cb08adab3bec56090fd?utm_campaign=1055&utm_source=git)** | Boise, ID, United States | On Site | Dec 19 |
 | **[Intuit](https://www.intuit.com)** | **[Summer 2027: Cybersecurity Compliance Intern](https://jobright.ai/jobs/info/6acfced52cc4e9d17e90a982?utm_campaign=1055&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 19 |
 | **[Amgen](http://www.amgen.com)** | **[Undergrad Intern – Regulatory Science Automation Associate (Summer 2027)](https://jobright.ai/jobs/info/6b23f0fb155d4348d2e2aa42?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 19 |
-| **[SPX Technologies](http://www.spx.com)** | **[Legal Intern Job Details / our team](https://jobright.ai/jobs/info/6aeeac740fe787d00ed181c6?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Dec 19 |
-| ↳ | **[Legal Intern](https://jobright.ai/jobs/info/6aee3b925c81f621d31143f4?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Dec 19 |
+| **[SPX Technologies](http://www.spx.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b0acc8eb80cc2b409d87fd6?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Dec 19 |
+| ↳ | **[Legal Intern Job Details / our team](https://jobright.ai/jobs/info/6aeeac740fe787d00ed181c6?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Dec 19 |
 | **[Thomas J. Henry Law](http://thomasjhenrylaw.com)** | **[2L Summer Associate](https://jobright.ai/jobs/info/6a9870db11f73b6462c8eb05?utm_campaign=1055&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 19 |
 | **[Beal Bank USA](https://www.bealbank.com/)** | **[BSA and Compliance Analyst](https://jobright.ai/jobs/info/6b25e3ba6b78cb6383708890?utm_campaign=1055&utm_source=git)** | Plano, TX, United States | On Site | Dec 18 |
 | **[PT Indorama Petrochemical](http://www.indoramaventures.com)** | **[Corporate Governance Intern 2027 Job Details / Indorama Ventures](https://jobright.ai/jobs/info/6affd58fdd029d798066eb6e?utm_campaign=1055&utm_source=git)** | Hilton Head Island, SC, United States | On Site | Dec 18 |
@@ -125,13 +126,13 @@ For a complete list, click the following sortable link below:
 | **[Koch](https://www.kochinc.com)** | **[1L Summer 2027 Internship - Wichita](https://jobright.ai/jobs/info/6aebc9f482f0ac077443d11e?utm_campaign=1055&utm_source=git)** | Wichita, KS, United States | On Site | Dec 18 |
 | ↳ | **[1L Summer 2027 Internship](https://jobright.ai/jobs/info/6aef821c8022f8ddd319ec31?utm_campaign=1055&utm_source=git)** | Wichita, KS, United States | On Site | Dec 18 |
 | **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 18 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeba0d1f40efa43f4a195bb?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 18 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af2167e905985ccaa408278?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 18 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeba0e582f0ac077443bbb4?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 18 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af21696905985ccaa4082fd?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 18 |
 | **[Baker Tilly](https://www.bakertilly.global/)** | **[Summer 2027 Legal Intern](https://jobright.ai/jobs/info/6b24ce69dede5efba584d458?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 18 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6adfb3d99e3e874dbfbaf40f?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 18 |
 | **[Amgen](http://www.amgen.com)** | **[Graduate Intern - Regulatory Affairs - Obesity](https://jobright.ai/jobs/info/6b1c5a2f4818b9566e319a40?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
-| ↳ | **[Grad Intern Regulatory Science (Summer 2027)](https://jobright.ai/jobs/info/6b203f91b85f755e2216dc3c?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
 | ↳ | **[Grad Intern - Regulatory Writing (Summer 2027)](https://jobright.ai/jobs/info/6b203f935db7d5b78193b4eb?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
+| ↳ | **[Grad Intern Regulatory Science (Summer 2027)](https://jobright.ai/jobs/info/6b203f91b85f755e2216dc3c?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
 | **[Kalispel Tribe of Indians](https://kalispeltribe.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b25c6dcb389ac6326ac3a15?utm_campaign=1055&utm_source=git)** | Airway Heights, WA, United States | On Site | Dec 18 |
 | **[Thomas J. Henry Law](http://thomasjhenrylaw.com)** | **[1L Summer Associate](https://jobright.ai/jobs/info/6adaf916cb58d64fcd371f3b?utm_campaign=1055&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 18 |
 | **[Kroll](http://www.kroll.com)** | **[Intern, Investigations Diligence & Compliance (Specialist)](https://jobright.ai/jobs/info/6b243ac9d32cd76f641e6ff5?utm_campaign=1055&utm_source=git)** | Boston, MA, United States | On Site | Dec 18 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Anchor QEA](https://www.anchorqea.com/)** | **[Internship - Legal](https://jobright.ai/jobs/info/6b246742426e36520832682f?utm_campaign=1055&utm_source=git)** | Houston, TX, United States | Remote | Dec 17 |
 | **[Nutrien](https://www.nutrien.com/)** | **[Intern, Integrity](https://jobright.ai/jobs/info/6b2474a3e1324869ae9fffae?utm_campaign=1055&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 17 |
 | **[Triumph](https://triumph.io)** | **[Compliance Innovation & Operations Intern](https://jobright.ai/jobs/info/6b247b1b79cb96bfd8bf36e4?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 17 |
-| **[NEOGOV](http://www.neogov.com)** | **[Unpaid Legal Intern Fall 2026 - Spring 2027 (Atlantic/Cape May, Various Divisions)](https://jobright.ai/jobs/info/69ee466758811370cb143b83?utm_campaign=1055&utm_source=git)** | Atlantic/Cape May Vicinage (Multiple Locations), NJ | Hybrid | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

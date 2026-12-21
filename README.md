@@ -70,8 +70,8 @@ For a complete list, click the following sortable link below:
 | **[Environmental Defense Fund](https://www.edf.org/)** | **[1L Legal Intern](https://jobright.ai/jobs/info/6aed8359c7498922fe0c3390?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | Remote | Dec 20 |
 | **[Levy Restaurants](http://www.levyrestaurants.com/)** | **[On-Deck Summer Internship - Legal](https://jobright.ai/jobs/info/6b275222b389ac6326ac70c4?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 19 |
 | **[Foodbuy USA](http://www.foodbuy.com)** | **[On-Deck Summer Internship - Legal](https://jobright.ai/jobs/info/6b2744b9095adb918528b532?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 19 |
-| **[WME](https://www.wmeagency.com)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b270b7eb389ac6326ac6944?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Legal](https://jobright.ai/jobs/info/6b270b808c05d77f4126ad90?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
+| **[WME](https://www.wmeagency.com)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b270b808c05d77f4126ad90?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Legal](https://jobright.ai/jobs/info/6b270b7eb389ac6326ac6944?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern - E&C Project Compliance](https://jobright.ai/jobs/info/6b2713186b78cb638370b225?utm_campaign=1055&utm_source=git)** | Houston, TX, United States | On Site | Dec 19 |
 | ↳ | **[Intern - Contract Admin Natural Gas](https://jobright.ai/jobs/info/6adaa75c4c3adc437cecee63?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 19 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b2706ba14df4cb6e63ca3c9?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
@@ -100,10 +100,10 @@ For a complete list, click the following sortable link below:
 | **[Another Planet Entertainment](http://apeconcerts.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6b25ea16095adb91852888bd?utm_campaign=1055&utm_source=git)** | Berkeley, CA, United States | On Site | Dec 18 |
 | **[Valley Bank](https://www.valley.com)** | **[Intern - Model Risk Management](https://jobright.ai/jobs/info/6b258221095adb9185285a6a?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
 | **[Related Group](http://relatedgroup.com/)** | **[Legal Department Intern](https://jobright.ai/jobs/info/6b25a0466b78cb6383706bbd?utm_campaign=1055&utm_source=git)** | Miami, FL, United States | On Site | Dec 18 |
-| **[WME Group](https://www.wmeagency.com)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b270b796b78cb638370af90?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Legal](https://jobright.ai/jobs/info/6b2713b56b78cb638370b278?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b27172e095adb918528b159?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Legal](https://jobright.ai/jobs/info/6b27172e095adb918528b158?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
+| **[WME Group](https://www.wmeagency.com)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b2713b56b78cb638370b278?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Legal](https://jobright.ai/jobs/info/6b270b796b78cb638370af90?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b27172e095adb918528b158?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Legal](https://jobright.ai/jobs/info/6b27172e095adb918528b159?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | **[Goldman Sachs](https://www.goldmansachs.com)** | **[2027 / Americas / Returnship Program / Salt Lake City / Compliance / Seasonal Intern](https://jobright.ai/jobs/info/6b2588628adab3bec560a1cf?utm_campaign=1055&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 18 |
 | ↳ | **[2027 / Americas / Returnship Program / Dallas / Compliance / Seasonal Intern](https://jobright.ai/jobs/info/6b2588628adab3bec560a1ce?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern - Legal](https://jobright.ai/jobs/info/6b25c07b6b78cb6383707e23?utm_campaign=1055&utm_source=git)** | Houston, TX, United States | On Site | Dec 18 |
@@ -112,8 +112,8 @@ For a complete list, click the following sortable link below:
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Attorney I-IV - Criminal Division](https://jobright.ai/jobs/info/6b25b4f98c05d77f41267301?utm_campaign=1055&utm_source=git)** | Kingman, AZ, United States | Hybrid | Dec 18 |
 | **[Valley Bank](https://www.valley.com)** | **[Intern - AML Compliance](https://jobright.ai/jobs/info/6b25822a095adb9185285a70?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
 | ↳ | **[Intern - Operational Risk](https://jobright.ai/jobs/info/6b2582308adab3bec5609ef1?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Fraud Risk Management](https://jobright.ai/jobs/info/6b2582488adab3bec5609f09?utm_campaign=1055&utm_source=git)** | Jericho, NY, United States | On Site | Dec 18 |
 | ↳ | **[Intern -  Consumer Compliance](https://jobright.ai/jobs/info/6b258237095adb9185285a7c?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
+| ↳ | **[Intern - Fraud Risk Management](https://jobright.ai/jobs/info/6b2582488adab3bec5609f09?utm_campaign=1055&utm_source=git)** | Jericho, NY, United States | On Site | Dec 18 |
 | ↳ | **[Intern - FCC (Fraud Crimes Compliance)](https://jobright.ai/jobs/info/6b258256095adb9185285a94?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
 | **[Cook County State’s Attorney’s Office](https://www.cookcountystatesattorney.org/)** | **[Law Student - Summer 2027 Volunteer Law Clerk Application](https://jobright.ai/jobs/info/6b25b13ab389ac6326ac2d50?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 18 |
 | **[Valley Bank](https://www.valley.com)** | **[Intern - Enterprise Compliance](https://jobright.ai/jobs/info/6b2582258adab3bec5609ee4?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
@@ -150,11 +150,11 @@ For a complete list, click the following sortable link below:
 | **[BAE Systems](http://www.baesystems.com)** | **[NonTechnical Intern 4](https://jobright.ai/jobs/info/6acfca5012303667b98a0524?utm_campaign=1055&utm_source=git)** | Nashua, NH, United States | Hybrid | Dec 18 |
 | **[Koch](https://www.kochinc.com)** | **[1L Summer 2027 Internship - Wichita](https://jobright.ai/jobs/info/6aebc9f482f0ac077443d11e?utm_campaign=1055&utm_source=git)** | Wichita, KS, United States | On Site | Dec 18 |
 | ↳ | **[1L Summer 2027 Internship](https://jobright.ai/jobs/info/6aef821c8022f8ddd319ec31?utm_campaign=1055&utm_source=git)** | Wichita, KS, United States | On Site | Dec 18 |
-| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeba0d1f40efa43f4a195bb?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 18 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 18 |
+| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 18 |
 | ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af2167e905985ccaa408278?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 18 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeba0e582f0ac077443bbb4?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 18 |
 | **[Baker Tilly](https://www.bakertilly.global/)** | **[Summer 2027 Legal Intern](https://jobright.ai/jobs/info/6b24ce69dede5efba584d458?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 18 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6adfb3d99e3e874dbfbaf40f?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 18 |
-| **[Amgen](http://www.amgen.com)** | **[Grad Intern Regulatory Science (Summer 2027)](https://jobright.ai/jobs/info/6b203f91b85f755e2216dc3c?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
-| ↳ | **[Graduate Intern - Regulatory Affairs - Obesity](https://jobright.ai/jobs/info/6b1c5a2f4818b9566e319a40?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
+| **[Amgen](http://www.amgen.com)** | **[Grad Intern - Regulatory Writing (Summer 2027)](https://jobright.ai/jobs/info/6b203f935db7d5b78193b4eb?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
+| ↳ | **[Grad Intern Regulatory Science (Summer 2027)](https://jobright.ai/jobs/info/6b203f91b85f755e2216dc3c?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

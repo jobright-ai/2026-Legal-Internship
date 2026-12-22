@@ -57,6 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Travelers](https://www.travelers.com/)** | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4961cd45dc30fb7d306b7?utm_campaign=1055&utm_source=git)** | Irvine, CA, United States | Hybrid | Dec 22 |
+| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4961bfb2cd420ace57ee0?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 22 |
+| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4a0d077c09cb3bd4ad453?utm_campaign=1055&utm_source=git)** | St. Paul, MN, United States | Hybrid | Dec 22 |
+| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4a0c6d45dc30fb7d30b6f?utm_campaign=1055&utm_source=git)** | Richardson, TX, United States | Hybrid | Dec 22 |
+| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6ae4961677c09cb3bd4acfb3?utm_campaign=1055&utm_source=git)** | Overland Park, KS, United States | Hybrid | Dec 22 |
+| ↳ | **[Risk Control Intern](https://jobright.ai/jobs/info/6af1e87b905985ccaa406979?utm_campaign=1055&utm_source=git)** | Charlotte, NC, United States | Hybrid | Dec 22 |
+| **[Robinhood](https://www.robinhood.com)** | **[Product Regulatory and Privacy Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0e7f5a7e6652edfa94aa0b?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
+| ↳ | **[Crypto Legal Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0e7f8e9494bbeafd9ac476?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | On Site | Dec 22 |
+| ↳ | **[Corporate and Commercial Legal Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0e7f6aee8438c63c0146b4?utm_campaign=1055&utm_source=git)** | Washington, DC, United States | On Site | Dec 22 |
 | **[New York Power Authority](http://www.nypa.gov)** | **[Legal Intern](https://jobright.ai/jobs/info/6af93bab9501ee962015e453?utm_campaign=1055&utm_source=git)** | Albany, NY, United States | Hybrid | Dec 22 |
 | **[TruStage](https://www.trustage.com/ventures)** | **[Information Technology - Technology Compliance Internship (Hybrid - Madison WI)](https://jobright.ai/jobs/info/6b0e430b7e6652edfa949def?utm_campaign=1055&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 22 |
 | **[Crowe](https://www.crowe.com)** | **[Risk Intern](https://jobright.ai/jobs/info/6a7f63f0927c79391ad0884b?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 22 |
@@ -142,19 +151,10 @@ For a complete list, click the following sortable link below:
 | **[Related Group](http://relatedgroup.com/)** | **[Legal Department Intern](https://jobright.ai/jobs/info/6b25a0466b78cb6383706bbd?utm_campaign=1055&utm_source=git)** | Miami, FL, United States | On Site | Dec 18 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b270b796b78cb638370af90?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | ↳ | **[Intern, Legal](https://jobright.ai/jobs/info/6b2713b56b78cb638370b278?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b27172e095adb918528b158?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Legal](https://jobright.ai/jobs/info/6b27172e095adb918528b159?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b27172e095adb918528b159?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Legal](https://jobright.ai/jobs/info/6b27172e095adb918528b158?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | **[Goldman Sachs](https://www.goldmansachs.com)** | **[2027 / Americas / Returnship Program / Salt Lake City / Compliance / Seasonal Intern](https://jobright.ai/jobs/info/6b2588628adab3bec560a1cf?utm_campaign=1055&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 18 |
 | ↳ | **[2027 / Americas / Returnship Program / Dallas / Compliance / Seasonal Intern](https://jobright.ai/jobs/info/6b2588628adab3bec560a1ce?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern - Legal](https://jobright.ai/jobs/info/6b25c07b6b78cb6383707e23?utm_campaign=1055&utm_source=git)** | Houston, TX, United States | On Site | Dec 18 |
 | ↳ | **[Intern- Contract Admin](https://jobright.ai/jobs/info/6b25c06a14df4cb6e63c72c4?utm_campaign=1055&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
-| **[LWCC](https://www.lwcc.com/)** | **[Law Clerks 2027](https://jobright.ai/jobs/info/6b22c501714c4b0694cee2ff?utm_campaign=1055&utm_source=git)** | Baton Rouge, Louisiana, United States | On Site | Dec 18 |
-| **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Attorney I-IV - Criminal Division](https://jobright.ai/jobs/info/6b25b4f98c05d77f41267301?utm_campaign=1055&utm_source=git)** | Kingman, AZ, United States | Hybrid | Dec 18 |
-| **[Valley Bank](https://www.valley.com)** | **[Intern - AML Compliance](https://jobright.ai/jobs/info/6b25822a095adb9185285a70?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Operational Risk](https://jobright.ai/jobs/info/6b2582308adab3bec5609ef1?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
-| ↳ | **[Intern - Fraud Risk Management](https://jobright.ai/jobs/info/6b2582488adab3bec5609f09?utm_campaign=1055&utm_source=git)** | Jericho, NY, United States | On Site | Dec 18 |
-| ↳ | **[Intern -  Consumer Compliance](https://jobright.ai/jobs/info/6b258237095adb9185285a7c?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
-| ↳ | **[Intern - FCC (Fraud Crimes Compliance)](https://jobright.ai/jobs/info/6b258256095adb9185285a94?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
-| **[Cook County State’s Attorney’s Office](https://www.cookcountystatesattorney.org/)** | **[Law Student - Summer 2027 Volunteer Law Clerk Application](https://jobright.ai/jobs/info/6b25b13ab389ac6326ac2d50?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 18 |
-| **[Valley Bank](https://www.valley.com)** | **[Intern - Enterprise Compliance](https://jobright.ai/jobs/info/6b2582258adab3bec5609ee4?utm_campaign=1055&utm_source=git)** | Morristown, NJ, United States | On Site | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

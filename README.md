@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Hikma Pharmaceuticals](http://hikma.com)** | **[Intern -Regulatory Compliance](https://jobright.ai/jobs/info/6b1014344594df9bdec1a288?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 25 |
+| ↳ | **[Intern - Regulatory Affairs](https://jobright.ai/jobs/info/6b1014a36aaa284d4e1fe873?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 25 |
+| **[Arch Insurance Group Inc.](https://insurance.archgroup.com)** | **[Legal Summer Intern](https://jobright.ai/jobs/info/6b1423aa94d171c12f0e4099?utm_campaign=1055&utm_source=git)** | White Plains, NY, United States | Hybrid | Dec 25 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Contracts Intern, Summer 2027 - Wayne, NJ](https://jobright.ai/jobs/info/6ad932cbb0725dc268ddadec?utm_campaign=1055&utm_source=git)** | Wayne, NJ, United States | On Site | Dec 25 |
 | **[Roc Nation](http://rocnation.com)** | **[Spring 2027 Intern - Legal (Commercial Transactions)](https://jobright.ai/jobs/info/6b11ca8c1ea92104b5f85b1a?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 | **[WTW](https://www.wtwco.com)** | **[Early Careers: Corporate Risk and Broking - Internship - Client Advocacy, Commercial Lines - New York, Chicago and Atlanta -2027](https://jobright.ai/jobs/info/6af5bd66323c531f31e2c605?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 25 |
@@ -76,8 +79,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Legal Intern (Summer 2027)](https://jobright.ai/jobs/info/6b07457e20135524ca72b5b5?utm_campaign=1055&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 24 |
 | **[Guardant Health](http://guardanthealth.com)** | **[Legal Compliance Intern](https://jobright.ai/jobs/info/6b2ceb037dc005e5d7573d7f?utm_campaign=1055&utm_source=git)** | Palo Alto, CA, United States | Hybrid | Dec 24 |
 | **[TAIRC](https://www.tairc.com/)** | **[Regulatory Compliance Specialist](https://jobright.ai/jobs/info/6b2cec1fc470f06583e475f4?utm_campaign=1055&utm_source=git)** | Indiana, United States | Remote | Dec 24 |
-| **[Hikma Pharmaceuticals](http://hikma.com)** | **[Intern - Regulatory Affairs](https://jobright.ai/jobs/info/6b1014a36aaa284d4e1fe873?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 24 |
-| ↳ | **[Intern -Regulatory Compliance](https://jobright.ai/jobs/info/6b1014344594df9bdec1a288?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 24 |
 | **[Philips](https://www.philips.com)** | **[Intern/Co-op - Regulatory Affairs - San Diego, CA - Summer 2027](https://jobright.ai/jobs/info/6b2c4e34b9c5ea21ace0ccbd?utm_campaign=1055&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
 | **[General Atomics](http://www.ga.com)** | **[Intern - Import/Export Compliance Administrator](https://jobright.ai/jobs/info/6ae2ccbda33a3dfa7359328f?utm_campaign=1055&utm_source=git)** | San Diego, CA, United States | On Site | Dec 23 |
 | **[Guardant Health](http://guardanthealth.com)** | **[Intellectual Property Intern](https://jobright.ai/jobs/info/6b2d206e7dc005e5d75745f4?utm_campaign=1055&utm_source=git)** | Palo Alto, CA, United States | Hybrid | Dec 23 |
@@ -119,8 +120,8 @@ For a complete list, click the following sortable link below:
 | **[Tarte Cosmetics](https://tartecosmetics.com/)** | **[Summer 2027 Regulatory Internship](https://jobright.ai/jobs/info/6b2bf89c8933287d373368b1?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Internal Services - Intern - Legal - Summer 2027](https://jobright.ai/jobs/info/6b2bf2748933287d373364c1?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 23 |
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - DOR - Legal Services Job Details / State of Indiana](https://jobright.ai/jobs/info/6b21a7547f1a1669054d1f61?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 23 |
-| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af2167e905985ccaa408278?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 23 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeb9addf40efa43f4a19153?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 23 |
+| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af21696905985ccaa4082fd?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 23 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeba0d1f40efa43f4a195bb?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 23 |
 | ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 23 |
 | **[RaceTrac](http://www.racetrac.com/)** | **[Compliance Intern](https://jobright.ai/jobs/info/6b0f02588da39f9dd1b94e46?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[Fort Wayne Metals](http://fwmetals.com)** | **[Summer 2027 Internships - Trade Compliance/Legal](https://jobright.ai/jobs/info/6b2be1997906d2159fe46efc?utm_campaign=1055&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 23 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[State of Oklahoma](https://oklahoma.gov/)** | **[Legal Intern](https://jobright.ai/jobs/info/6b2ae3010ca95bbbff87e3a9?utm_campaign=1055&utm_source=git)** | Oklahoma County, United States of America | On Site | Dec 22 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Law Student Intern](https://jobright.ai/jobs/info/6b2ade700f76006e96e0d4b9?utm_campaign=1055&utm_source=git)** | Hamilton, OH, United States | On Site | Dec 22 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - GRM, AML Investigations Intern (4 Months)](https://jobright.ai/jobs/info/6b2adda90f76006e96e0d447?utm_campaign=1055&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
-| ↳ | **[2027 Summer - GRM, AML Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b2ac44a0f76006e96e0c758?utm_campaign=1055&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

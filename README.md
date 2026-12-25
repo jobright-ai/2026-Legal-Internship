@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[WTW](https://www.wtwco.com)** | **[Early Careers: Corporate Risk and Broking - Internship - Client Advocacy, Commercial Lines - New York, Chicago and Atlanta -2027](https://jobright.ai/jobs/info/6af1f8e08cbcfef4a59d6e1b?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 25 |
+| **[WTW](https://www.wtwco.com)** | **[Early Careers: Corporate Risk and Broking - Internship - Client Advocacy, Commercial Lines - New York, Chicago and Atlanta -2027](https://jobright.ai/jobs/info/6af5bd66323c531f31e2c605?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 25 |
 | **[Insmed Incorporated](https://insmed.com)** | **[Summer Intern - DSPV Compliance](https://jobright.ai/jobs/info/6af4b98c9144106c56a20f2c?utm_campaign=1055&utm_source=git)** | Bridgewater, NJ, United States | Hybrid | Dec 25 |
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6adfb3d99e3e874dbfbaf40f?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 24 |
 | **[CAMBA](https://camba.org/)** | **[Housing Legal Internship, Summer 2027- CAMBA Legal Services (CLS)](https://jobright.ai/jobs/info/6b2db23fc470f06583e4993a?utm_campaign=1055&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 24 |
@@ -117,9 +117,9 @@ For a complete list, click the following sortable link below:
 | **[Tarte Cosmetics](https://tartecosmetics.com/)** | **[Summer 2027 Regulatory Internship](https://jobright.ai/jobs/info/6b2bf89c8933287d373368b1?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Internal Services - Intern - Legal - Summer 2027](https://jobright.ai/jobs/info/6b2bf2748933287d373364c1?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 23 |
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - DOR - Legal Services Job Details / State of Indiana](https://jobright.ai/jobs/info/6b21a7547f1a1669054d1f61?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 23 |
-| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af2167e905985ccaa408278?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 23 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeb9addf40efa43f4a19153?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 23 |
+| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af21696905985ccaa4082fd?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 23 |
 | ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 23 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeb9addf40efa43f4a19153?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 23 |
 | **[RaceTrac](http://www.racetrac.com/)** | **[Compliance Intern](https://jobright.ai/jobs/info/6b0f02588da39f9dd1b94e46?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[Fort Wayne Metals](http://fwmetals.com)** | **[Summer 2027 Internships - Trade Compliance/Legal](https://jobright.ai/jobs/info/6b2be1997906d2159fe46efc?utm_campaign=1055&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 23 |
 | **[Nestlé](https://www.nestle.com)** | **[2027 Legal 1L Internship](https://jobright.ai/jobs/info/6b0f2f9bf9455b0083abf897?utm_campaign=1055&utm_source=git)** | Arlington, VA, United States | On Site | Dec 23 |

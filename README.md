@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[American Industrial Transport - AITX](https://aitx.com/)** | **[Legal (Compliance & Risk Management) Intern](https://jobright.ai/jobs/info/6b126a3dcb4e76ecee63fa03?utm_campaign=1055&utm_source=git)** | St. Charles, MO, United States | On Site | Dec 26 |
+| ↳ | **[Legal - Contracts Internship](https://jobright.ai/jobs/info/6b126a32085aa0770a933f02?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 26 |
 | **[Everest](https://www.everestglobal.com/)** | **[2027 Legal Summer Internship Program](https://jobright.ai/jobs/info/6b13300464a918e3999f9407?utm_campaign=1055&utm_source=git)** | Warren, NJ, United States | Hybrid | Dec 26 |
 | **[Brennan Center for Justice](http://www.brennancenter.org/)** | **[Summer 2027 Democracy Legal Internship - NYC and DC](https://jobright.ai/jobs/info/6ac085244ac55253f5d692d6?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 | ↳ | **[Summer 2027 Liberty and National Security Legal Internship - NYC and DC](https://jobright.ai/jobs/info/6ac08536d9621c5b28397ea8?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
@@ -65,7 +67,7 @@ For a complete list, click the following sortable link below:
 | **[TAIRC](https://www.tairc.com/)** | **[Privacy Counsel (Data Privacy Lawyer)](https://jobright.ai/jobs/info/6b2ee96ca1c613142a3b27b4?utm_campaign=1055&utm_source=git)** | Indiana, United States | Remote | Dec 25 |
 | **[The Legal Aid Society](https://legalaidnyc.org/)** | **[Civil Practice Legal Intern – Spring 2027](https://jobright.ai/jobs/info/6abfbeb1d9621c5b28394371?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 | ↳ | **[Law Reform Legal Intern – Spring 2027](https://jobright.ai/jobs/info/6abfbeb0064da25272e05a50?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Legal)](https://jobright.ai/jobs/info/6aa16323dbc0e60e37e110f3?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 25 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Legal)](https://jobright.ai/jobs/info/6aa1684a2f936e4a53dab84b?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 25 |
 | **[Hikma Pharmaceuticals](http://hikma.com)** | **[Intern -Regulatory Compliance](https://jobright.ai/jobs/info/6b1014344594df9bdec1a288?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 25 |
 | ↳ | **[Intern - Regulatory Affairs](https://jobright.ai/jobs/info/6b1014a36aaa284d4e1fe873?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 25 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Contracts Intern, Summer 2027 - Wayne, NJ](https://jobright.ai/jobs/info/6ad932cbb0725dc268ddadec?utm_campaign=1055&utm_source=git)** | Wayne, NJ, United States | On Site | Dec 25 |
@@ -127,14 +129,14 @@ For a complete list, click the following sortable link below:
 | **[Tarte Cosmetics](https://tartecosmetics.com/)** | **[Summer 2027 Regulatory Internship](https://jobright.ai/jobs/info/6b2bf89c8933287d373368b1?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Internal Services - Intern - Legal - Summer 2027](https://jobright.ai/jobs/info/6b2bf2748933287d373364c1?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 23 |
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - DOR - Legal Services Job Details / State of Indiana](https://jobright.ai/jobs/info/6b21a7547f1a1669054d1f61?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 23 |
-| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeb9addf40efa43f4a19153?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 23 |
+| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af2167e905985ccaa408278?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 23 |
 | ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 23 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af2167e905985ccaa408278?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 23 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeba0e582f0ac077443bbb4?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 23 |
 | **[RaceTrac](http://www.racetrac.com/)** | **[Compliance Intern](https://jobright.ai/jobs/info/6b0f02588da39f9dd1b94e46?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[Fort Wayne Metals](http://fwmetals.com)** | **[Summer 2027 Internships - Trade Compliance/Legal](https://jobright.ai/jobs/info/6b2be1997906d2159fe46efc?utm_campaign=1055&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 23 |
 | **[Nestlé](https://www.nestle.com)** | **[2027 Legal 1L Internship](https://jobright.ai/jobs/info/6b0f2f9bf9455b0083abf897?utm_campaign=1055&utm_source=git)** | Arlington, VA, United States | On Site | Dec 23 |
 | **[ALO](https://www.aloyoga.com/)** | **[Legal Intern](https://jobright.ai/jobs/info/6ad69fde950ef68d5183bce6?utm_campaign=1055&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 23 |
-| **[Carson Group](https://www.carsongroup.com/)** | **[Risk Management Intern/Recent Grad](https://jobright.ai/jobs/info/6abd6f7a8ff3fb9b3bc70989?utm_campaign=1055&utm_source=git)** | Omaha, Nebraska, United States | On Site | Dec 23 |
+| **[Carson Group](https://www.carsongroup.com/)** | **[Risk Management Intern/Recent Grad](https://jobright.ai/jobs/info/6aaaf98ec85610f4a4842bcc?utm_campaign=1055&utm_source=git)** | Omaha, Nebraska, United States | On Site | Dec 23 |
 | **[Airbnb](https://www.airbnb.com)** | **[Legal Intern, General Counsel](https://jobright.ai/jobs/info/6b0f061db92357529f920152?utm_campaign=1055&utm_source=git)** | United States | Remote | Dec 23 |
 | **[Fox Corporation](https://www.foxcorporation.com)** | **[Summer 2027 FOX Corporation Internship Program - Business and Legal Affairs](https://jobright.ai/jobs/info/6aba2ced53f24fb3b7fe813c?utm_campaign=1055&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 23 |
 | **[Robinhood](https://www.robinhood.com)** | **[Product Regulatory and Privacy Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0e7f5a7e6652edfa94aa0b?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Ignite Funding](https://ignitefunding.com)** | **[Legal Department Intern](https://jobright.ai/jobs/info/6b2b25dc82ee6486b0b55dc6?utm_campaign=1055&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 22 |
 | **[MannKind Corporation](http://mannkindcorp.com)** | **[Intellectual Property Paralegal](https://jobright.ai/jobs/info/6b2aff280f76006e96e0e7bd?utm_campaign=1055&utm_source=git)** | Danbury, CT, United States | Hybrid | Dec 22 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Corporate Legal Internship](https://jobright.ai/jobs/info/6b0605900e7eacd1ea645557?utm_campaign=1055&utm_source=git)** | Falls Church, VA, United States | On Site | Dec 22 |
-| **[Moderna](http://www.modernatx.com)** | **[Intern, Regulatory Affairs](https://jobright.ai/jobs/info/6b2ae40782ee6486b0b54345?utm_campaign=1055&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 22 |
-| **[NYS Division of Human Rights](https://dhr.ny.gov)** | **[Legal Intern (Student Assistant)](https://jobright.ai/jobs/info/6b2b155982ee6486b0b5591b?utm_campaign=1055&utm_source=git)** | Buffalo, NY, United States | Hybrid | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

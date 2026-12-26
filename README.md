@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[AbbVie](https://www.abbvie.com)** | **[2027 1L Summer Associate](https://jobright.ai/jobs/info/6ada2c0c4c3adc437ceca159?utm_campaign=1055&utm_source=git)** | North Chicago, IL, United States | On Site | Dec 26 |
+| **[Ramp](https://ramp.com)** | **[Risk Strategy Intern](https://jobright.ai/jobs/info/6af7497de3d8d612bf421d8f?utm_campaign=1055&utm_source=git)** | New York City, NY, United States | Hybrid | Dec 26 |
+| **[Tapestry](http://www.tapestry.com/)** | **[Summer ESG, Sustainability, & Trade Compliance Internship](https://jobright.ai/jobs/info/6af755988242286400644215?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 26 |
+| **[Welltower™ Inc. (NYSE:WELL)](http://www.welltower.com)** | **[Summer '27 Intern - Legal](https://jobright.ai/jobs/info/6aa17c93ef23570cae2440ce?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 | **[American Industrial Transport - AITX](https://aitx.com/)** | **[Legal (Compliance & Risk Management) Intern](https://jobright.ai/jobs/info/6b126a3dcb4e76ecee63fa03?utm_campaign=1055&utm_source=git)** | St. Charles, MO, United States | On Site | Dec 26 |
 | ↳ | **[Legal - Contracts Internship](https://jobright.ai/jobs/info/6b126a32085aa0770a933f02?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 26 |
 | **[Everest](https://www.everestglobal.com/)** | **[2027 Legal Summer Internship Program](https://jobright.ai/jobs/info/6b13300464a918e3999f9407?utm_campaign=1055&utm_source=git)** | Warren, NJ, United States | Hybrid | Dec 26 |
@@ -129,9 +133,9 @@ For a complete list, click the following sortable link below:
 | **[Tarte Cosmetics](https://tartecosmetics.com/)** | **[Summer 2027 Regulatory Internship](https://jobright.ai/jobs/info/6b2bf89c8933287d373368b1?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[Deloitte](https://www2.deloitte.com)** | **[Internal Services - Intern - Legal - Summer 2027](https://jobright.ai/jobs/info/6b2bf2748933287d373364c1?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 23 |
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - DOR - Legal Services Job Details / State of Indiana](https://jobright.ai/jobs/info/6b21a7547f1a1669054d1f61?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 23 |
-| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af2167e905985ccaa408278?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 23 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 23 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeba0e582f0ac077443bbb4?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 23 |
+| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 23 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeb9addf40efa43f4a19153?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 23 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af21696905985ccaa4082fd?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 23 |
 | **[RaceTrac](http://www.racetrac.com/)** | **[Compliance Intern](https://jobright.ai/jobs/info/6b0f02588da39f9dd1b94e46?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[Fort Wayne Metals](http://fwmetals.com)** | **[Summer 2027 Internships - Trade Compliance/Legal](https://jobright.ai/jobs/info/6b2be1997906d2159fe46efc?utm_campaign=1055&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 23 |
 | **[Nestlé](https://www.nestle.com)** | **[2027 Legal 1L Internship](https://jobright.ai/jobs/info/6b0f2f9bf9455b0083abf897?utm_campaign=1055&utm_source=git)** | Arlington, VA, United States | On Site | Dec 23 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Sarepta Therapeutics](https://www.sarepta.com)** | **[Law Clerk Co-op](https://jobright.ai/jobs/info/6b2b6d55f7e7f735c23b385e?utm_campaign=1055&utm_source=git)** | Cambridge, MA, United States | Hybrid | Dec 22 |
 | **[Philips](https://www.philips.com)** | **[Intern/Co-op - Regulatory Affairs - San Diego, CA - Summer 2027](https://jobright.ai/jobs/info/6b2c451ba09435ffa5771a16?utm_campaign=1055&utm_source=git)** | San Diego, CA, United States | On Site | Dec 22 |
 | **[CME Group](http://www.cmegroup.com)** | **[Market Regulation - Data Investigations Intern - Summer 2027](https://jobright.ai/jobs/info/6b2c496bc59bb841665fce0e?utm_campaign=1055&utm_source=git)** | Chicago, IL, United States | On Site | Dec 22 |
-| **[Selective Insurance](https://www.selective.com/)** | **[Legal Co-Op](https://jobright.ai/jobs/info/6b2b3f97fa9450e2fd07ec01?utm_campaign=1055&utm_source=git)** | Elmsford, NY, United States | Hybrid | Dec 22 |
-| **[Ignite Funding](https://ignitefunding.com)** | **[Legal Department Intern](https://jobright.ai/jobs/info/6b2b25dc82ee6486b0b55dc6?utm_campaign=1055&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 22 |
-| **[MannKind Corporation](http://mannkindcorp.com)** | **[Intellectual Property Paralegal](https://jobright.ai/jobs/info/6b2aff280f76006e96e0e7bd?utm_campaign=1055&utm_source=git)** | Danbury, CT, United States | Hybrid | Dec 22 |
-| **[BAE Systems](http://www.baesystems.com)** | **[Corporate Legal Internship](https://jobright.ai/jobs/info/6b0605900e7eacd1ea645557?utm_campaign=1055&utm_source=git)** | Falls Church, VA, United States | On Site | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->

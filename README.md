@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[New York State Insurance Fund (NYSIF)](https://ww3.nysif.com/)** | **[Office of General Counsel Intern- Multiple positions](https://jobright.ai/jobs/info/6af749d68242286400643a3d?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 27 |
 | **[Saputo Inc.](http://www.saputo.com/)** | **[Intern, Quality Assurance & Regulatory Affairs](https://jobright.ai/jobs/info/6af71ccfd0eefb7d11b88ee1?utm_campaign=1055&utm_source=git)** | Saint-Laurent, QC, Canada | On Site | Dec 27 |
 | **[Advocates for Children of New York](http://www.advocatesforchildren.org)** | **[Summer Law Student Intern Program in Education Advocacy](https://jobright.ai/jobs/info/6a87f8bb4afae74a0834a579?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 27 |
 | **[MSIG](https://www.msigusa.com/)** | **[Risk Management Intern](https://jobright.ai/jobs/info/6adbb18f9e3e874dbfba1468?utm_campaign=1055&utm_source=git)** | New York, NY, United States | Hybrid | Dec 27 |
@@ -74,9 +75,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Contracts Intern, Summer 2027 - Fort Wayne, IN](https://jobright.ai/jobs/info/6aebbf68f40efa43f4a1a58b?utm_campaign=1055&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 26 |
 | **[First Financial Bank](http://www.bankatfirst.com)** | **[Intern, Enterprise Risk Management](https://jobright.ai/jobs/info/6b1313e027e95e21ac716ac3?utm_campaign=1055&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 26 |
 | ↳ | **[Intern, Fraud](https://jobright.ai/jobs/info/6b13806e94d171c12f0e2395?utm_campaign=1055&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 26 |
-| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 26 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeb9addf40efa43f4a19153?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 26 |
-| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af21696905985ccaa4082fd?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 26 |
+| **[Clean Harbors](http://www.cleanharbors.com)** | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6aeba0e582f0ac077443bbb4?utm_campaign=1055&utm_source=git)** | Norwell, MA, United States | On Site | Dec 26 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6af2167e905985ccaa408278?utm_campaign=1055&utm_source=git)** | Dugway, UT, United States | On Site | Dec 26 |
+| ↳ | **[Compliance Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b05e993460ce5352ae3c85f?utm_campaign=1055&utm_source=git)** | La Porte, TX, United States | On Site | Dec 26 |
 | **[Colorado Judicial Branch](https://www.coloradojudicial.gov)** | **[Law Clerk Internship](https://jobright.ai/jobs/info/6b12ff5f27e95e21ac715d8d?utm_campaign=1055&utm_source=git)** | Glenwood Springs, CO, United States | On Site | Dec 26 |
 | **[Ilitch Companies](https://www.ilitchholdings.com)** | **[Compliance & Audit Intern](https://jobright.ai/jobs/info/6af64b08a4a5218a07e8538e?utm_campaign=1055&utm_source=git)** | Detroit, MI, United States | Hybrid | Dec 26 |
 | **[First Financial Bank](http://www.bankatfirst.com)** | **[Intern, Legal](https://jobright.ai/jobs/info/6b1438cade6c72603b5147b0?utm_campaign=1055&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 26 |
@@ -94,7 +95,7 @@ For a complete list, click the following sortable link below:
 | **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Legal Intern](https://jobright.ai/jobs/info/6adfb3d99e3e874dbfbaf40f?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 25 |
 | **[The Legal Aid Society](https://legalaidnyc.org/)** | **[Civil Practice Legal Intern – Spring 2027](https://jobright.ai/jobs/info/6abfbeb1d9621c5b28394371?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 | ↳ | **[Law Reform Legal Intern – Spring 2027](https://jobright.ai/jobs/info/6abfbeb0064da25272e05a50?utm_campaign=1055&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Legal)](https://jobright.ai/jobs/info/6aa16323dbc0e60e37e110f3?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 25 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Legal)](https://jobright.ai/jobs/info/6aa1684a2f936e4a53dab84b?utm_campaign=1055&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 25 |
 | **[Hikma Pharmaceuticals](http://hikma.com)** | **[Intern -Regulatory Compliance](https://jobright.ai/jobs/info/6b1014344594df9bdec1a288?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 25 |
 | ↳ | **[Intern - Regulatory Affairs](https://jobright.ai/jobs/info/6b1014a36aaa284d4e1fe873?utm_campaign=1055&utm_source=git)** | Columbus, OH, United States | On Site | Dec 25 |
 | **[BAE Systems](http://www.baesystems.com)** | **[Contracts Intern, Summer 2027 - Wayne, NJ](https://jobright.ai/jobs/info/6ad932cbb0725dc268ddadec?utm_campaign=1055&utm_source=git)** | Wayne, NJ, United States | On Site | Dec 25 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[State of Indiana](https://www.in.gov)** | **[Governor's Summer Intern - DOR - Legal Services Job Details / State of Indiana](https://jobright.ai/jobs/info/6b21a7547f1a1669054d1f61?utm_campaign=1055&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 23 |
 | **[Fox Corporation](https://www.foxcorporation.com)** | **[Summer 2027 FOX Corporation Internship Program - Business and Legal Affairs](https://jobright.ai/jobs/info/6aba1a1f7e7131f2020d5ab6?utm_campaign=1055&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 23 |
 | **[RaceTrac](http://www.racetrac.com/)** | **[Compliance Intern](https://jobright.ai/jobs/info/6b0f02588da39f9dd1b94e46?utm_campaign=1055&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
-| **[Fort Wayne Metals](http://fwmetals.com)** | **[Summer 2027 Internships - Trade Compliance/Legal](https://jobright.ai/jobs/info/6b2be1997906d2159fe46efc?utm_campaign=1055&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
